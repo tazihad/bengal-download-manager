@@ -99,15 +99,17 @@ Qt, ICU, GTK); see the architectural options in
   which are used on KDE desktops.
 * `debug/` is empty but must stay; Flatpak uses it as the debug-extension mount
   point declared in the deployment metadata.
-* `sbom/` removal is cosmetic and may be undesirable if you want to keep the
-  base app's SBOM metadata for compliance tooling.
+* `sbom/` only describes `qtpdf`, `qtwebengine`, and `qtwebview`. WebEngine is
+  already stripped by `BASEAPP_REMOVE_WEBENGINE=1` and QtPdf is pruned above, so
+  the files no longer describe anything shipped. Keep them only if a downstream
+  compliance pipeline expects the base app's original SBOM.
 
 ---
 
-## How to prune
+## How the prune is applied
 
-Add a cleanup step that runs **after** the base app's cleanup script. In
-`flatpak/bd.com.zihad.BengalDownloadManager.yaml`:
+The cleanup is applied in `flatpak/bd.com.zihad.BengalDownloadManager.yaml` as
+commands that run **after** the base app's cleanup script:
 
 ```yaml
 cleanup-commands:
@@ -120,6 +122,8 @@ cleanup-commands:
     /app/lib/plugins
     /app/lib/qml
     /app/lib/sbom
+  - >-
+    rm -f
     /app/lib/libQt6Pdf.so
     /app/lib/libQt6Pdf.so.6
     /app/lib/libQt6Pdf.so.6.11.2
@@ -129,14 +133,23 @@ cleanup-commands:
     /app/lib/libQt6PdfQuick.so
     /app/lib/libQt6PdfQuick.so.6
     /app/lib/libQt6PdfQuick.so.6.11.2
+  - >-
+    rm -f
+    /app/bin/pyinstaller
+    /app/bin/pyi-archive_viewer
+    /app/bin/pyi-bindepend
+    /app/bin/pyi-grab_version
+    /app/bin/pyi-makespec
+    /app/bin/pyi-set_version
+    /app/bin/setuptools-scm
+    /app/bin/vcs-versioning
 ```
 
-While there, the build-tool leftovers in `/app/bin` can go too (they are not
-under `lib/`, but come from the same PyInstaller build step):
-
-```yaml
-  - rm -f /app/bin/pyinstaller /app/bin/pyi-* /app/bin/setuptools-scm /app/bin/vcs-versioning
-```
+`cleanup-commands` is used instead of a declarative `cleanup:` list on purpose:
+`cleanup:` patterns are only matched against files installed by manifest
+modules. The `python3.13/`, QtPdf, `plugins/`, `qml/`, and `sbom/` entries come
+from the PyQt BaseApp, not from a module in this manifest, so a `cleanup:` entry
+would silently match nothing.
 
 ### Verification
 

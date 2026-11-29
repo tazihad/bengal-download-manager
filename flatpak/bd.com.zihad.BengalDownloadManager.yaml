@@ -8,6 +8,39 @@ command: bengal-download-manager
 
 cleanup-commands:
   - /app/cleanup-BaseApp.sh
+  # The app ships as a frozen PyInstaller onedir bundle, so everything it needs
+  # at runtime lives in /app/lib/bengal-download-manager/_internal. The PyQt
+  # BaseApp payload below is unused (see docs/FLATPAK_LIB_AUDIT.md) and would
+  # otherwise add ~48 MiB to the installed app.
+  - >-
+    rm -rf
+    /app/lib/python3.13
+    /app/lib/python
+    /app/lib/x86_64-linux-gnu
+    /app/lib/plugins
+    /app/lib/qml
+    /app/lib/sbom
+  - >-
+    rm -f
+    /app/lib/libQt6Pdf.so
+    /app/lib/libQt6Pdf.so.6
+    /app/lib/libQt6Pdf.so.6.11.2
+    /app/lib/libQt6PdfWidgets.so
+    /app/lib/libQt6PdfWidgets.so.6
+    /app/lib/libQt6PdfWidgets.so.6.11.2
+    /app/lib/libQt6PdfQuick.so
+    /app/lib/libQt6PdfQuick.so.6
+    /app/lib/libQt6PdfQuick.so.6.11.2
+  - >-
+    rm -f
+    /app/bin/pyinstaller
+    /app/bin/pyi-archive_viewer
+    /app/bin/pyi-bindepend
+    /app/bin/pyi-grab_version
+    /app/bin/pyi-makespec
+    /app/bin/pyi-set_version
+    /app/bin/setuptools-scm
+    /app/bin/vcs-versioning
 
 build-options:
   env:
