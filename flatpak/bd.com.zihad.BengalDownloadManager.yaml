@@ -41,6 +41,24 @@ cleanup-commands:
     /app/bin/pyi-set_version
     /app/bin/setuptools-scm
     /app/bin/vcs-versioning
+  # Slim the PyInstaller bundle: symlink any duplicate shared libraries
+  # (top-level → PyQt6/Qt6/lib/) and remove build artifacts that are not
+  # needed at runtime (see scripts/slim_bundle.sh)
+  - >-
+    for f in /app/lib/bengal-download-manager/_internal/*.so*; do
+      [ -e "$f" ] || continue
+      [ -L "$f" ] && continue
+      b=$(basename "$f")
+      if [ -e "/app/lib/bengal-download-manager/_internal/PyQt6/Qt6/lib/$b" ] &&
+         cmp -s "$f" "/app/lib/bengal-download-manager/_internal/PyQt6/Qt6/lib/$b"; then
+        rm -f "$f"
+        ln -s "PyQt6/Qt6/lib/$b" "$f"
+      fi
+    done
+  - >-
+    find /app/lib/bengal-download-manager/_internal -type d -name __pycache__ -prune -exec rm -rf {} + 2>/dev/null || true
+  - >-
+    find /app/lib/bengal-download-manager/_internal -type f -name '*.pyc' -delete 2>/dev/null || true
 
 build-options:
   env:

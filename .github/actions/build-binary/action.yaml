@@ -38,6 +38,10 @@ runs:
           exit 1
         fi
 
+        # Slim the bundle: symlink duplicate shared libraries and remove
+        # unnecessary build artifacts (see scripts/slim_bundle.sh)
+        bash ../scripts/slim_bundle.sh "${ONEDIR_DIR}/_internal"
+
         # Preserve the onedir bundle for downstream packaging (DEB/RPM/Tarball)
         mkdir -p ../dist
         rm -rf "../dist/bengal-download-manager"
