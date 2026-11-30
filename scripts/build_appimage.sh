@@ -64,8 +64,8 @@ ln -sf ../lib/bengal-download-manager/bengal-download-manager AppDir/usr/bin/ben
 ln -sf usr/lib/bengal-download-manager/bengal-download-manager AppDir/bengal-download-manager
 
 # Slim the bundle: symlink duplicate shared libraries and remove
-# unnecessary build artifacts (see scripts/slim_bundle.sh)
-bash "$SCRIPT_DIR/slim_bundle.sh" AppDir/usr/lib/bengal-download-manager/_internal
+# unnecessary build artifacts (see flatpak/slim_bundle.sh)
+bash "$SCRIPT_DIR/../flatpak/slim_bundle.sh" AppDir/usr/lib/bengal-download-manager/_internal
 for s in 16 32 48 64 128 256 512; do
     if [ -f "assets/icons/${s}x${s}.png" ]; then
         install -Dm644 "assets/icons/${s}x${s}.png" "AppDir/usr/share/icons/hicolor/${s}x${s}/apps/bd.com.zihad.BengalDownloadManager.png"

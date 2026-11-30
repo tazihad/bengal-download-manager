@@ -113,8 +113,8 @@ runs:
         ln -sf /app/lib/bengal-download-manager/bengal-download-manager "$BUILD_DIR/files/bin/bengal-download-manager"
 
         # Slim the bundle: symlink duplicate shared libraries and remove
-        # unnecessary build artifacts (see scripts/slim_bundle.sh)
-        bash "$PWD/scripts/slim_bundle.sh" "$BUILD_DIR/files/lib/bengal-download-manager/_internal"
+        # unnecessary build artifacts (see flatpak/slim_bundle.sh)
+        bash "$PWD/flatpak/slim_bundle.sh" "$BUILD_DIR/files/lib/bengal-download-manager/_internal"
 
         if [ -f "assets/bin/linux/${ARCH}/aria2c" ]; then
           cp "assets/bin/linux/${ARCH}/aria2c" "$BUILD_DIR/files/bin/aria2c"
