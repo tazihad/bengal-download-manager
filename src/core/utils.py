@@ -499,12 +499,33 @@ def get_user_home_dir() -> str:
 def get_user_downloads_dir() -> str:
     """
     Returns the user's default Downloads directory.
-    Checks XDG user dirs (~/.config/user-dirs.dirs) with real home support for Snap/Flatpak,
-    falling back to ~/Downloads under the real user home.
+
+    Prefers Qt's XDG-resolved download location (which Flatpak and desktop
+    runtimes configure correctly, including localized folder names), then
+    falls back to parsing user-dirs.dirs and finally ~/Downloads.
     """
+    # 1. Prefer Qt/XDG resolver (handles localized names and Flatpak sandboxes).
+    try:
+        from PyQt6.QtCore import QStandardPaths
+        dl = QStandardPaths.writableLocation(QStandardPaths.StandardLocation.DownloadLocation)
+        if dl:
+            dl = os.path.abspath(os.path.expanduser(dl))
+            if os.path.isabs(dl):
+                # In Snap, QStandardPaths may resolve inside the snap-confined HOME.
+                # Fall back to the real-home XDG logic in that case.
+                snap_user_data = os.environ.get("SNAP_USER_DATA")
+                if snap_user_data:
+                    snap_root = os.path.abspath(snap_user_data)
+                    if dl == snap_root or dl.startswith(snap_root + os.sep):
+                        dl = ""
+                if dl:
+                    return dl
+    except Exception:
+        pass
+
     home = get_user_home_dir()
 
-    # 1. Check XDG user-dirs configuration in user's real home
+    # 2. Check XDG user-dirs configuration in user's real home.
     user_dirs_file = os.path.join(home, ".config", "user-dirs.dirs")
     if os.path.isfile(user_dirs_file):
         try:
@@ -517,11 +538,11 @@ def get_user_downloads_dir() -> str:
                             val = parts[1].strip().strip('"').strip("'")
                             val = val.replace("$HOME", home).replace("${HOME}", home)
                             if val:
-                                return os.path.abspath(val)
+                                return os.path.abspath(os.path.expanduser(val))
         except Exception:
             pass
 
-    # 2. Fallback to ~/Downloads under real home
+    # 3. Fallback to ~/Downloads under real home.
     return os.path.join(home, "Downloads")
 
 
