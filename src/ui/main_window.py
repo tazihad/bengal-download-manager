@@ -6292,9 +6292,9 @@ class MainWindow(QMainWindow):
         if use_aria2:
             if is_debug_mode():
                 logger.debug("[MainWindow] Routing '%s' to Aria2Worker engine (save_dir=%s, supports_range=%s)",
-                             resume_filename or target_filename, save_dir, supports_range)
+                             target_filename, save_dir, supports_range)
             worker = Aria2Worker(
-                url, item_ref.row(), save_dir, resume_filename,
+                url, item_ref.row(), save_dir, target_filename,
                 user_agent=user_agent, cookies=cookies, temp_dir=temp_dir,
                 referrer=referrer,
                 allow_resume=allow_resume,
@@ -6304,9 +6304,9 @@ class MainWindow(QMainWindow):
         else:
             if is_debug_mode():
                 logger.debug("[MainWindow] Routing '%s' to Python DownloadWorker engine (save_dir=%s, is_aria2_live=%s, supports_range=%s)",
-                             resume_filename or target_filename, save_dir, is_aria2_live, supports_range)
+                             target_filename, save_dir, is_aria2_live, supports_range)
             worker = DownloadWorker(
-                url, item_ref.row(), save_dir, resume_filename,
+                url, item_ref.row(), save_dir, target_filename,
                 user_agent=user_agent, cookies=cookies, temp_dir=temp_dir,
                 referrer=referrer,
                 allow_resume=allow_resume,
@@ -8200,7 +8200,11 @@ class MainWindow(QMainWindow):
                         is_queue_item = bool(item_ref.data(Qt.ItemDataRole.UserRole + 14))
                         self._set_status_text(r, "Downloading")
                         self._set_row_bold(r, True)
-                        self._start_download_worker(url, item_ref, show_dialog=False if is_queue_item else None)
+                        self._start_download_worker(
+                            url, item_ref,
+                            resume_filename=item_ref.text(),
+                            show_dialog=False if is_queue_item else None,
+                        )
                     started = True
                     break
             if not started:
