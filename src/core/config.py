@@ -63,6 +63,32 @@ def _normalize_snap_path(path: str) -> str:
 
     return path
 
+
+def _normalize_flatpak_download_path(path: str) -> str:
+    """Remap old Flatpak fallback paths (~/Downloads/...) to the real XDG download dir.
+
+    On non-English locales, the sandbox exposes the localized download directory
+    (e.g. ~/Hämtningar) but older versions fell back to ~/Downloads, which is an
+    unexported ephemeral tmpfs path inside Flatpak.
+    """
+    if not path or not isinstance(path, str):
+        return path
+    if not (os.path.exists("/.flatpak-info") or os.environ.get("FLATPAK_ID")):
+        return path
+
+    real_dl = os.path.abspath(get_user_downloads_dir())
+    bad_base = os.path.abspath(os.path.join(get_user_home_dir(), "Downloads"))
+    if real_dl == bad_base:
+        return path
+
+    norm = os.path.abspath(path)
+    if norm == bad_base:
+        return real_dl
+    bad_prefix = bad_base + os.sep
+    if norm.startswith(bad_prefix):
+        return os.path.join(real_dl, norm[len(bad_prefix):])
+    return path
+
 def load_category_config():
     path = os.path.join(get_config_dir(), "categories.json")
     defaults = get_default_categories()
@@ -78,7 +104,8 @@ def load_category_config():
                         loaded["categories"][cat] = default_val
                     else:
                         cat_path = loaded["categories"][cat].get("path", "")
-                        loaded["categories"][cat]["path"] = _normalize_snap_path(cat_path)
+                        cat_path = _normalize_snap_path(cat_path)
+                        loaded["categories"][cat]["path"] = _normalize_flatpak_download_path(cat_path)
                 if "temp_dir" not in loaded or not loaded["temp_dir"]:
                     loaded["temp_dir"] = os.path.join(get_cache_dir(), "downloads")
                 return loaded
