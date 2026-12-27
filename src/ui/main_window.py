@@ -832,6 +832,10 @@ class MainWindow(QMainWindow):
         ext_chrome_store.triggered.connect(lambda: QDesktopServices.openUrl(QUrl("https://chromewebstore.google.com/detail/bengal-dm-connector/maabnenhophnabkehjgdaidaglneocbi")))
         ext_menu.addAction(ext_chrome_store)
 
+        ext_edge_store = QAction(self.tr("&Edge Add-ons Store"), self)
+        ext_edge_store.triggered.connect(lambda: QDesktopServices.openUrl(QUrl("https://microsoftedge.microsoft.com/addons/detail/bengal-dm-connector/omnmodiiakocdfgeihfgcdabifjpkekk")))
+        ext_menu.addAction(ext_edge_store)
+
         help_menu.addSeparator()
 
         about_action = QAction(self.tr("&About Bengal DM"), self)
@@ -1300,6 +1304,7 @@ class MainWindow(QMainWindow):
         self.status_media_label.setCursor(Qt.CursorShape.PointingHandCursor)
         self.status_media_label.setToolTip("Media Status (Click to open Media Downloader)")
         self.status_media_label.mousePressEvent = self._on_media_status_clicked
+        self._media_status_active = False
         status_bar.addPermanentWidget(self.sep_media)
         status_bar.addPermanentWidget(self.status_media_label)
 
@@ -1584,6 +1589,7 @@ class MainWindow(QMainWindow):
                 logger.debug("[MainWindow] Error querying active media downloads: %s", e)
 
         if active_media:
+            self._media_status_active = True
             count = len(active_media)
             if count == 1:
                 item = active_media[0]
@@ -1609,6 +1615,7 @@ class MainWindow(QMainWindow):
 
         # 2. Second priority: media engine downloading, checking, or updating
         if getattr(self, "_media_engine_worker", None) and self._media_engine_worker.isRunning():
+            self._media_status_active = True
             tool_info = getattr(self, "_media_engine_status", None)
             tool_name = tool_info[0] if tool_info else "Engine"
             display_text = tool_info[1] if tool_info else "Checking..."
@@ -1640,6 +1647,7 @@ class MainWindow(QMainWindow):
             return
 
         # 3. Third priority: idle media engine state
+        self._media_status_active = False
         try:
             from core.media_downloader import YtDlpManager, get_tool_version
             is_ready = YtDlpManager.is_binary_available()
@@ -1662,7 +1670,26 @@ class MainWindow(QMainWindow):
 
     def _on_media_status_clicked(self, event):
         if event and event.button() == Qt.MouseButton.LeftButton:
-            self.open_media_downloader()
+            self.open_media_downloader(expand_options=bool(getattr(self, "_media_status_active", False)))
+
+    def _expand_media_downloader_options(self, _attempt: int = 0):
+        """Click the Media Downloader 3-dot button once the dialog is shown and positioned."""
+        dlg = getattr(self, "_media_downloader_dlg", None)
+        if dlg is None or not hasattr(dlg, "btn_three_dots") or not MemoryGuard.is_widget_alive(dlg) or dlg.isHidden():
+            return
+        hub = getattr(dlg, "options_hub", None)
+        if hub is not None and hub.isVisible():
+            return
+        pos = dlg.mapToGlobal(QPoint(0, 0))
+        prev_pos = getattr(self, "_media_dlg_last_pos", None)
+        self._media_dlg_last_pos = pos
+        if _attempt < 12 and (prev_pos is None or prev_pos != pos):
+            QTimer.singleShot(30, lambda: self._expand_media_downloader_options(_attempt + 1))
+            return
+        try:
+            dlg.btn_three_dots.click()
+        except Exception as e:
+            logger.debug("[MainWindow] Failed to expand Media Downloader options hub: %s", e)
 
     def _check_media_engine_startup(self):
         """Automatically checks for missing media engine tools or updates on application startup."""
@@ -7433,7 +7460,7 @@ class MainWindow(QMainWindow):
         self._options_dlg.raise_()
         self._options_dlg.activateWindow()
 
-    def open_media_downloader(self, url=None, auto_analyze=False, auto_start=False, target_preset="", referrer=None, user_agent=None, custom_title=None, cookies=None, estimated_size_bytes=0, cookies_file=None):
+    def open_media_downloader(self, url=None, auto_analyze=False, auto_start=False, target_preset="", referrer=None, user_agent=None, custom_title=None, cookies=None, estimated_size_bytes=0, cookies_file=None, expand_options=False):
         from ui.dialogs import MediaDownloaderDialog
         if MemoryGuard.is_widget_alive(getattr(self, "_media_downloader_dlg", None)):
             if hasattr(self._media_downloader_dlg, "set_request_context"):
@@ -7450,6 +7477,8 @@ class MainWindow(QMainWindow):
                     self._media_downloader_dlg.analyze_and_download(url, auto_start=True, target_preset=target_preset)
                 else:
                     self._media_downloader_dlg.analyze_and_download(url, auto_start=False, target_preset=target_preset)
+            if expand_options:
+                QTimer.singleShot(0, self._expand_media_downloader_options)
             return
         self._media_downloader_dlg = MediaDownloaderDialog(main_window=self)
         self._media_downloader_dlg.finished.connect(lambda *_: setattr(self, "_media_downloader_dlg", None))
@@ -7468,6 +7497,8 @@ class MainWindow(QMainWindow):
                 self._media_downloader_dlg.analyze_and_download(url, auto_start=True, target_preset=target_preset)
             else:
                 self._media_downloader_dlg.analyze_and_download(url, auto_start=False, target_preset=target_preset)
+        if expand_options:
+            QTimer.singleShot(0, self._expand_media_downloader_options)
 
     def open_scheduler(self):
         from ui.dialogs import SchedulerDialog

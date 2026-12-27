@@ -81,7 +81,7 @@ class AboutDialog(QDialog):
         self.setWindowTitle(self.tr("About Bengal Download Manager"))
         self.setWindowIcon(QApplication.windowIcon())
         self.setModal(True)
-        self.setFixedWidth(480)
+        self.setFixedSize(480, 360)
 
         self.pkg_type = get_package_type()
         self.worker: Optional[VerificationWorker] = None

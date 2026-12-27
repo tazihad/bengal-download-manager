@@ -1579,16 +1579,31 @@ class MediaDownloaderDialog(QDialog):
         self.cmb_playlist_queue.setCurrentText("Main download queue")
         self.cmb_playlist_queue.blockSignals(False)
 
+    def _options_hub_global_pos(self) -> QPoint:
+        """Return the options hub position anchored to the 3-dot button, inside the dialog."""
+        hub = self.options_hub
+        btn = self.btn_three_dots
+        global_pos = btn.mapToGlobal(QPoint(0, btn.height() + 4))
+        origin = self.mapToGlobal(QPoint(0, 0))
+        origin_x, origin_y = origin.x(), origin.y()
+        x = global_pos.x() + btn.width() - hub.width() + 10
+        y = global_pos.y() - 10
+        x = max(origin_x, min(x, origin_x + self.width() - hub.width()))
+        y = max(origin_y, min(y, origin_y + self.height() - hub.height()))
+        return QPoint(x, y)
+
     def _toggle_options_hub(self):
         if self.options_hub.isVisible():
             self.options_hub.hide()
         else:
-            global_pos = self.btn_three_dots.mapToGlobal(QPoint(0, self.btn_three_dots.height() + 4))
-            x = global_pos.x() + self.btn_three_dots.width() - self.options_hub.width() + 10
-            y = global_pos.y() - 10
-            self.options_hub.move(x, y)
+            self.options_hub.move(self._options_hub_global_pos())
             self.options_hub.show()
             self.options_hub.raise_()
+
+    def moveEvent(self, event):
+        super().moveEvent(event)
+        if getattr(self, "options_hub", None) and self.options_hub.isVisible():
+            self.options_hub.move(self._options_hub_global_pos())
 
     def check_all_dependencies(self, force_download: bool = False, target_tool: str = ""):
         """Spawns DependencyManagerWorker to verify and install missing engines."""

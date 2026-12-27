@@ -39,61 +39,71 @@
         </message>
         <message>
             <location filename="../src/ui/dialogs/about.py" line="150" />
+            <source>Deb Build</source>
+            <translation>Deb Build</translation>
+        </message>
+        <message>
+            <location filename="../src/ui/dialogs/about.py" line="151" />
+            <source>RPM Build</source>
+            <translation>RPM Build</translation>
+        </message>
+        <message>
+            <location filename="../src/ui/dialogs/about.py" line="152" />
             <source>Tar Build</source>
             <translation>Tar Build</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/about.py" line="153" />
+            <location filename="../src/ui/dialogs/about.py" line="155" />
             <source>Version:</source>
             <translation>Version:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/about.py" line="171" />
+            <location filename="../src/ui/dialogs/about.py" line="173" />
             <source>License:</source>
             <translation>License:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/about.py" line="174" />
+            <location filename="../src/ui/dialogs/about.py" line="176" />
             <source>Contact:</source>
             <translation>Contact:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/about.py" line="185" />
+            <location filename="../src/ui/dialogs/about.py" line="187" />
             <source>Project Site:</source>
             <translation>Project Site:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/about.py" line="200" />
+            <location filename="../src/ui/dialogs/about.py" line="202" />
             <source>OK</source>
             <translation>OK</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/about.py" line="217" />
+            <location filename="../src/ui/dialogs/about.py" line="219" />
             <source>Verifying...</source>
             <translation>Verifying...</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/about.py" line="230" />
+            <location filename="../src/ui/dialogs/about.py" line="232" />
             <source>✔ Verified Source</source>
             <translation>✔ Verified Source</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/about.py" line="238" />
+            <location filename="../src/ui/dialogs/about.py" line="240" />
             <source>⚠ No network</source>
             <translation>⚠ No network</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/about.py" line="239" />
+            <location filename="../src/ui/dialogs/about.py" line="241" />
             <source>Could not verify package authenticity: no network connection</source>
             <translation>Could not verify package authenticity: no network connection</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/about.py" line="247" />
+            <location filename="../src/ui/dialogs/about.py" line="249" />
             <source>✖ Unverified Source</source>
             <translation>✖ Unverified Source</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/about.py" line="248" />
+            <location filename="../src/ui/dialogs/about.py" line="250" />
             <source>Source verification failed</source>
             <translation>Source verification failed</translation>
         </message>
@@ -852,12 +862,12 @@
             <translation>Downloads Added</translation>
         </message>
         <message>
-            <source>e.g. *.pdf, *.zip, doc_*</source>
-            <translation>e.g. *.pdf, *.zip, doc_*</translation>
-        </message>
-        <message>
             <source>0 files (0 B)</source>
             <translation>0 files (0 B)</translation>
+        </message>
+        <message>
+            <source>e.g. *.pdf, *.zip, doc_*</source>
+            <translation>e.g. *.pdf, *.zip, doc_*</translation>
         </message>
     </context>
     <context>
@@ -995,7 +1005,7 @@
             <translation>Restart download from the beginning</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="2638" />
+            <location filename="../src/ui/main_window.py" line="2646" />
             <location filename="../src/ui/main_window.py" line="617" />
             <location filename="../src/ui/main_window.py" line="565" />
             <source>Delete</source>
@@ -1210,239 +1220,249 @@
             <translation>&amp;Chromium / Chrome (GitHub Releases)</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="833" />
+            <location filename="../src/ui/main_window.py" line="831" />
+            <source>&amp;Chrome Web Store</source>
+            <translation>&amp;Chrome Web Store</translation>
+        </message>
+        <message>
+            <location filename="../src/ui/main_window.py" line="835" />
+            <source>&amp;Edge Add-ons Store</source>
+            <translation>&amp;Edge Add-ons Store</translation>
+        </message>
+        <message>
+            <location filename="../src/ui/main_window.py" line="841" />
             <source>&amp;About Bengal DM</source>
             <translation>&amp;About Bengal DM</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="3583" />
-            <location filename="../src/ui/main_window.py" line="1010" />
+            <location filename="../src/ui/main_window.py" line="3591" />
+            <location filename="../src/ui/main_window.py" line="1018" />
             <source>Categories</source>
             <translation>Categories</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="3584" />
-            <location filename="../src/ui/main_window.py" line="1010" />
+            <location filename="../src/ui/main_window.py" line="3592" />
+            <location filename="../src/ui/main_window.py" line="1018" />
             <source>Download categories</source>
             <translation>Download categories</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="3586" />
-            <location filename="../src/ui/main_window.py" line="1012" />
+            <location filename="../src/ui/main_window.py" line="3594" />
+            <location filename="../src/ui/main_window.py" line="1020" />
             <source>All Downloads</source>
             <translation>All Downloads</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="3587" />
-            <location filename="../src/ui/main_window.py" line="1016" />
+            <location filename="../src/ui/main_window.py" line="3595" />
+            <location filename="../src/ui/main_window.py" line="1024" />
             <source>Show all downloads regardless of category or status</source>
             <translation>Show all downloads regardless of category or status</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="3589" />
-            <location filename="../src/ui/main_window.py" line="1021" />
+            <location filename="../src/ui/main_window.py" line="3597" />
+            <location filename="../src/ui/main_window.py" line="1029" />
             <source>Compressed</source>
             <translation>Compressed</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="3589" />
-            <location filename="../src/ui/main_window.py" line="1021" />
+            <location filename="../src/ui/main_window.py" line="3597" />
+            <location filename="../src/ui/main_window.py" line="1029" />
             <source>Filter downloads in Compressed category</source>
             <translation>Filter downloads in Compressed category</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="3590" />
-            <location filename="../src/ui/main_window.py" line="1022" />
+            <location filename="../src/ui/main_window.py" line="3598" />
+            <location filename="../src/ui/main_window.py" line="1030" />
             <source>Documents</source>
             <translation>Documents</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="3590" />
-            <location filename="../src/ui/main_window.py" line="1022" />
+            <location filename="../src/ui/main_window.py" line="3598" />
+            <location filename="../src/ui/main_window.py" line="1030" />
             <source>Filter downloads in Documents category</source>
             <translation>Filter downloads in Documents category</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="3591" />
-            <location filename="../src/ui/main_window.py" line="1023" />
+            <location filename="../src/ui/main_window.py" line="3599" />
+            <location filename="../src/ui/main_window.py" line="1031" />
             <source>Music</source>
             <translation>Music</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="3591" />
-            <location filename="../src/ui/main_window.py" line="1023" />
+            <location filename="../src/ui/main_window.py" line="3599" />
+            <location filename="../src/ui/main_window.py" line="1031" />
             <source>Filter downloads in Music category</source>
             <translation>Filter downloads in Music category</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="3592" />
-            <location filename="../src/ui/main_window.py" line="1024" />
+            <location filename="../src/ui/main_window.py" line="3600" />
+            <location filename="../src/ui/main_window.py" line="1032" />
             <source>Programs</source>
             <translation>Programs</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="3592" />
-            <location filename="../src/ui/main_window.py" line="1024" />
+            <location filename="../src/ui/main_window.py" line="3600" />
+            <location filename="../src/ui/main_window.py" line="1032" />
             <source>Filter downloads in Programs category</source>
             <translation>Filter downloads in Programs category</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="3593" />
-            <location filename="../src/ui/main_window.py" line="1025" />
+            <location filename="../src/ui/main_window.py" line="3601" />
+            <location filename="../src/ui/main_window.py" line="1033" />
             <source>Video</source>
             <translation>Video</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="3593" />
-            <location filename="../src/ui/main_window.py" line="1025" />
+            <location filename="../src/ui/main_window.py" line="3601" />
+            <location filename="../src/ui/main_window.py" line="1033" />
             <source>Filter downloads in Video category</source>
             <translation>Filter downloads in Video category</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="3602" />
-            <location filename="../src/ui/main_window.py" line="1034" />
+            <location filename="../src/ui/main_window.py" line="3610" />
+            <location filename="../src/ui/main_window.py" line="1042" />
             <source>Status</source>
             <translation>Status</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="3603" />
-            <location filename="../src/ui/main_window.py" line="1034" />
+            <location filename="../src/ui/main_window.py" line="3611" />
+            <location filename="../src/ui/main_window.py" line="1042" />
             <source>Filter by download status</source>
             <translation>Filter by download status</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="3605" />
-            <location filename="../src/ui/main_window.py" line="1036" />
+            <location filename="../src/ui/main_window.py" line="3613" />
+            <location filename="../src/ui/main_window.py" line="1044" />
             <source>Incomplete</source>
             <translation>Incomplete</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="3606" />
-            <location filename="../src/ui/main_window.py" line="1040" />
+            <location filename="../src/ui/main_window.py" line="3614" />
+            <location filename="../src/ui/main_window.py" line="1048" />
             <source>Show active, paused, or pending downloads</source>
             <translation>Show active, paused, or pending downloads</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="3608" />
-            <location filename="../src/ui/main_window.py" line="1042" />
+            <location filename="../src/ui/main_window.py" line="3616" />
+            <location filename="../src/ui/main_window.py" line="1050" />
             <source>Finished</source>
             <translation>Finished</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="3609" />
-            <location filename="../src/ui/main_window.py" line="1046" />
+            <location filename="../src/ui/main_window.py" line="3617" />
+            <location filename="../src/ui/main_window.py" line="1054" />
             <source>Show completed downloads</source>
             <translation>Show completed downloads</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="3611" />
-            <location filename="../src/ui/main_window.py" line="2631" />
-            <location filename="../src/ui/main_window.py" line="1049" />
+            <location filename="../src/ui/main_window.py" line="3619" />
+            <location filename="../src/ui/main_window.py" line="2639" />
+            <location filename="../src/ui/main_window.py" line="1057" />
             <source>Schedule</source>
             <translation>Schedule</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="3612" />
-            <location filename="../src/ui/main_window.py" line="1049" />
+            <location filename="../src/ui/main_window.py" line="3620" />
+            <location filename="../src/ui/main_window.py" line="1057" />
             <source>Download scheduler and queues</source>
             <translation>Download scheduler and queues</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="3614" />
-            <location filename="../src/ui/main_window.py" line="1051" />
+            <location filename="../src/ui/main_window.py" line="3622" />
+            <location filename="../src/ui/main_window.py" line="1059" />
             <source>Queues</source>
             <translation>Queues</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="3615" />
-            <location filename="../src/ui/main_window.py" line="1054" />
+            <location filename="../src/ui/main_window.py" line="3623" />
+            <location filename="../src/ui/main_window.py" line="1062" />
             <source>Download queues and scheduler</source>
             <translation>Download queues and scheduler</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="3619" />
-            <location filename="../src/ui/main_window.py" line="1067" />
+            <location filename="../src/ui/main_window.py" line="3627" />
+            <location filename="../src/ui/main_window.py" line="1075" />
             <source>Main download queue</source>
             <translation>Main download queue</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="3619" />
-            <location filename="../src/ui/main_window.py" line="1067" />
+            <location filename="../src/ui/main_window.py" line="3627" />
+            <location filename="../src/ui/main_window.py" line="1075" />
             <source>Synchronization queue</source>
             <translation>Synchronization queue</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="4477" />
-            <location filename="../src/ui/main_window.py" line="3621" />
-            <location filename="../src/ui/main_window.py" line="2959" />
-            <location filename="../src/ui/main_window.py" line="1070" />
+            <location filename="../src/ui/main_window.py" line="4485" />
+            <location filename="../src/ui/main_window.py" line="3629" />
+            <location filename="../src/ui/main_window.py" line="2967" />
+            <location filename="../src/ui/main_window.py" line="1078" />
             <source>Queue: %1</source>
             <translation>Queue: %1</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="1765" />
+            <location filename="../src/ui/main_window.py" line="1773" />
             <source>Public IP copied to clipboard!</source>
             <translation>Public IP copied to clipboard!</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="2331" />
-            <location filename="../src/ui/main_window.py" line="2224" />
+            <location filename="../src/ui/main_window.py" line="2339" />
+            <location filename="../src/ui/main_window.py" line="2232" />
             <source>Show</source>
             <translation>Show</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="2328" />
-            <location filename="../src/ui/main_window.py" line="2224" />
+            <location filename="../src/ui/main_window.py" line="2336" />
+            <location filename="../src/ui/main_window.py" line="2232" />
             <source>Hide</source>
             <translation>Hide</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="2618" />
+            <location filename="../src/ui/main_window.py" line="2626" />
             <source>Start now</source>
             <translation>Start now</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="2622" />
+            <location filename="../src/ui/main_window.py" line="2630" />
             <source>Stop</source>
             <translation>Stop</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="2628" />
+            <location filename="../src/ui/main_window.py" line="2636" />
             <source>Edit queue</source>
             <translation>Edit queue</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="2643" />
+            <location filename="../src/ui/main_window.py" line="2651" />
             <source>Create new queue</source>
             <translation>Create new queue</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="4190" />
+            <location filename="../src/ui/main_window.py" line="4198" />
             <source>Show progress window</source>
             <translation>Show progress window</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="4459" />
+            <location filename="../src/ui/main_window.py" line="4467" />
             <source>New Queue</source>
             <translation>New Queue</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="4459" />
+            <location filename="../src/ui/main_window.py" line="4467" />
             <source>Enter queue name:</source>
             <translation>Enter queue name:</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="4696" />
+            <location filename="../src/ui/main_window.py" line="4704" />
             <source>Batch Added</source>
             <translation>Batch Added</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="4809" />
+            <location filename="../src/ui/main_window.py" line="4817" />
             <source>Direct download cancelled - this link is not a direct media stream. Use Standard mode.</source>
             <translation>Direct download cancelled - this link is not a direct media stream. Use Standard mode.</translation>
         </message>
         <message>
-            <location filename="../src/ui/main_window.py" line="6916" />
+            <location filename="../src/ui/main_window.py" line="6924" />
             <source>Stopped all download queues (Synchronization queue preserved)</source>
             <translation>Stopped all download queues (Synchronization queue preserved)</translation>
         </message>
@@ -1452,60 +1472,44 @@
             <translation>Aria2 engine unavailable - Direct download cancelled.</translation>
         </message>
         <message>
-            <source>Application Memory Usage (Resident Set Size)</source>
-            <translation>Application Memory Usage (Resident Set Size)</translation>
-        </message>
-        <message>
             <source>Media Engine: Missing or not installed\nClick to open Media Downloader and install</source>
             <translation>Media Engine: Missing or not installed\nClick to open Media Downloader and install</translation>
         </message>
         <message>
-            <source>Media Status (Click to open Media Downloader)</source>
-            <translation>Media Status (Click to open Media Downloader)</translation>
+            <source>0 items</source>
+            <translation>0 items</translation>
         </message>
         <message>
-            <source>Columns...</source>
-            <translation>Columns...</translation>
+            <source>Application Memory Usage (Resident Set Size)</source>
+            <translation>Application Memory Usage (Resident Set Size)</translation>
         </message>
         <message>
-            <source>Memory: 0 B</source>
-            <translation>Memory: 0 B</translation>
-        </message>
-        <message>
-            <source>No downloads in list</source>
-            <translation>No downloads in list</translation>
-        </message>
-        <message>
-            <source>) if can_show_progress else _fi(get_themed_icon(</source>
-            <translation>) if can_show_progress else _fi(get_themed_icon(</translation>
-        </message>
-        <message>
-            <source>IP: Detecting...</source>
-            <translation>IP: Detecting...</translation>
+            <source>● IPC: Ready</source>
+            <translation>● IPC: Ready</translation>
         </message>
         <message>
             <source>)),</source>
             <translation>)),</translation>
         </message>
         <message>
-            <source>Aria2 RPC Status</source>
-            <translation>Aria2 RPC Status</translation>
+            <source>Bengal Download Manager</source>
+            <translation>Bengal Download Manager</translation>
         </message>
         <message>
-            <source>)), self.tr(</source>
-            <translation>)), self.tr(</translation>
+            <source>Public IP: Unable to detect (offline or blocked)</source>
+            <translation>Public IP: Unable to detect (offline or blocked)</translation>
         </message>
         <message>
-            <source>● Media: Ready</source>
-            <translation>● Media: Ready</translation>
+            <source>), self.tr(</source>
+            <translation>), self.tr(</translation>
         </message>
         <message>
-            <source>Total Transfer Rate</source>
-            <translation>Total Transfer Rate</translation>
+            <source>Direct connection (Proxy host is empty)\nClick to configure</source>
+            <translation>Direct connection (Proxy host is empty)\nClick to configure</translation>
         </message>
         <message>
-            <source>Public IP Address (Click to copy)</source>
-            <translation>Public IP Address (Click to copy)</translation>
+            <source>Direct connection (No proxy configured)\nClick to configure</source>
+            <translation>Direct connection (No proxy configured)\nClick to configure</translation>
         </message>
         <message>
             <source>Speed: 0 B/s</source>
@@ -1516,20 +1520,36 @@
             <translation>),</translation>
         </message>
         <message>
-            <source>Direct connection (No proxy configured)\nClick to configure</source>
-            <translation>Direct connection (No proxy configured)\nClick to configure</translation>
+            <source>IP: Detecting...</source>
+            <translation>IP: Detecting...</translation>
         </message>
         <message>
-            <source>Bengal Download Manager</source>
-            <translation>Bengal Download Manager</translation>
+            <source>Proxy: Direct</source>
+            <translation>Proxy: Direct</translation>
         </message>
         <message>
-            <source>0 items</source>
-            <translation>0 items</translation>
+            <source>Public IP Address (Click to copy)</source>
+            <translation>Public IP Address (Click to copy)</translation>
         </message>
         <message>
-            <source>), self.tr(</source>
-            <translation>), self.tr(</translation>
+            <source>● Media: Ready</source>
+            <translation>● Media: Ready</translation>
+        </message>
+        <message>
+            <source>Columns...</source>
+            <translation>Columns...</translation>
+        </message>
+        <message>
+            <source>Media Status (Click to open Media Downloader)</source>
+            <translation>Media Status (Click to open Media Downloader)</translation>
+        </message>
+        <message>
+            <source>● Aria2: Ready</source>
+            <translation>● Aria2: Ready</translation>
+        </message>
+        <message>
+            <source>No downloads in list</source>
+            <translation>No downloads in list</translation>
         </message>
         <message>
             <source>Browser Extension IPC Status</source>
@@ -1540,24 +1560,24 @@
             <translation>Proxy Status (Click to configure)</translation>
         </message>
         <message>
-            <source>● IPC: Ready</source>
-            <translation>● IPC: Ready</translation>
+            <source>Total Transfer Rate</source>
+            <translation>Total Transfer Rate</translation>
         </message>
         <message>
-            <source>Direct connection (Proxy host is empty)\nClick to configure</source>
-            <translation>Direct connection (Proxy host is empty)\nClick to configure</translation>
+            <source>Memory: 0 B</source>
+            <translation>Memory: 0 B</translation>
         </message>
         <message>
-            <source>Public IP: Unable to detect (offline or blocked)</source>
-            <translation>Public IP: Unable to detect (offline or blocked)</translation>
+            <source>)), self.tr(</source>
+            <translation>)), self.tr(</translation>
         </message>
         <message>
-            <source>Proxy: Direct</source>
-            <translation>Proxy: Direct</translation>
+            <source>Aria2 RPC Status</source>
+            <translation>Aria2 RPC Status</translation>
         </message>
         <message>
-            <source>● Aria2: Ready</source>
-            <translation>● Aria2: Ready</translation>
+            <source>) if can_show_progress else _fi(get_themed_icon(</source>
+            <translation>) if can_show_progress else _fi(get_themed_icon(</translation>
         </message>
     </context>
     <context>
@@ -1568,7 +1588,7 @@
             <translation>Options</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1033" />
+            <location filename="../src/ui/dialogs/options.py" line="1042" />
             <location filename="../src/ui/dialogs/options.py" line="280" />
             <source>General</source>
             <translation>General</translation>
@@ -1609,648 +1629,648 @@
             <translation>Proxy / Socks</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="389" />
+            <location filename="../src/ui/dialogs/options.py" line="393" />
             <source>OK</source>
             <translation>OK</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="393" />
+            <location filename="../src/ui/dialogs/options.py" line="397" />
             <source>Save configuration changes and close dialog</source>
             <translation>Save configuration changes and close dialog</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="396" />
+            <location filename="../src/ui/dialogs/options.py" line="400" />
             <source>Cancel</source>
             <translation>Cancel</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="399" />
+            <location filename="../src/ui/dialogs/options.py" line="403" />
             <source>Discard changes and close dialog</source>
             <translation>Discard changes and close dialog</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="455" />
+            <location filename="../src/ui/dialogs/options.py" line="464" />
             <source>Theme and Appearance</source>
             <translation>Theme and Appearance</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="461" />
+            <location filename="../src/ui/dialogs/options.py" line="470" />
             <source>Theme:</source>
             <translation>Theme:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="464" />
-            <location filename="../src/ui/dialogs/options.py" line="462" />
+            <location filename="../src/ui/dialogs/options.py" line="473" />
+            <location filename="../src/ui/dialogs/options.py" line="471" />
             <source>Select application visual theme</source>
             <translation>Select application visual theme</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="482" />
+            <location filename="../src/ui/dialogs/options.py" line="491" />
             <source>Accent:</source>
             <translation>Accent:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="485" />
-            <location filename="../src/ui/dialogs/options.py" line="483" />
+            <location filename="../src/ui/dialogs/options.py" line="494" />
+            <location filename="../src/ui/dialogs/options.py" line="492" />
             <source>Select accent/highlight color</source>
             <translation>Select accent/highlight color</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="499" />
+            <location filename="../src/ui/dialogs/options.py" line="508" />
             <source>Icons:</source>
             <translation>Icons:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="502" />
-            <location filename="../src/ui/dialogs/options.py" line="500" />
+            <location filename="../src/ui/dialogs/options.py" line="511" />
+            <location filename="../src/ui/dialogs/options.py" line="509" />
             <source>Select icon theme set for toolbar and sidebar</source>
             <translation>Select icon theme set for toolbar and sidebar</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="511" />
+            <location filename="../src/ui/dialogs/options.py" line="520" />
             <source>Tray Icon:</source>
             <translation>Tray Icon:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="514" />
-            <location filename="../src/ui/dialogs/options.py" line="512" />
+            <location filename="../src/ui/dialogs/options.py" line="523" />
+            <location filename="../src/ui/dialogs/options.py" line="521" />
             <source>Select system tray icon style</source>
             <translation>Select system tray icon style</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="525" />
+            <location filename="../src/ui/dialogs/options.py" line="534" />
             <source>Title bar:</source>
             <translation>Title bar:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="526" />
+            <location filename="../src/ui/dialogs/options.py" line="535" />
             <source>Select title bar theme: follow system theme, system light, or system dark</source>
             <translation>Select title bar theme: follow system theme, system light, or system dark</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="528" />
+            <location filename="../src/ui/dialogs/options.py" line="537" />
             <source>Select title bar theme: Automatic (follow system theme), Light, or Dark</source>
             <translation>Select title bar theme: Automatic (follow system theme), Light, or Dark</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="537" />
+            <location filename="../src/ui/dialogs/options.py" line="546" />
             <source>Highlight text:</source>
             <translation>Highlight text:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="538" />
+            <location filename="../src/ui/dialogs/options.py" line="547" />
             <source>Select color of selected and highlighted text across table and menus</source>
             <translation>Select color of selected and highlighted text across table and menus</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="540" />
+            <location filename="../src/ui/dialogs/options.py" line="549" />
             <source>Select color of highlighted text: Automatic, White, Dark, Cyan, Yellow, Mint Green, Rose Pink, Orange, Lavender</source>
             <translation>Select color of highlighted text: Automatic, White, Dark, Cyan, Yellow, Mint Green, Rose Pink, Orange, Lavender</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="638" />
+            <location filename="../src/ui/dialogs/options.py" line="647" />
             <source>UI Settings</source>
             <translation>UI Settings</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="643" />
+            <location filename="../src/ui/dialogs/options.py" line="652" />
             <source>Scale:</source>
             <translation>Scale:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="646" />
-            <location filename="../src/ui/dialogs/options.py" line="644" />
+            <location filename="../src/ui/dialogs/options.py" line="655" />
+            <location filename="../src/ui/dialogs/options.py" line="653" />
             <source>Set user interface scale factor</source>
             <translation>Set user interface scale factor</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="670" />
+            <location filename="../src/ui/dialogs/options.py" line="679" />
             <source>Language:</source>
             <translation>Language:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="671" />
+            <location filename="../src/ui/dialogs/options.py" line="680" />
             <source>Select user interface language</source>
             <translation>Select user interface language</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="673" />
+            <location filename="../src/ui/dialogs/options.py" line="682" />
             <source>Select interface language (Restart recommended to apply changes to all windows)</source>
             <translation>Select interface language (Restart recommended to apply changes to all windows)</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="710" />
+            <location filename="../src/ui/dialogs/options.py" line="719" />
             <source>Options UI:</source>
             <translation>Options UI:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="711" />
+            <location filename="../src/ui/dialogs/options.py" line="720" />
             <source>Select options dialog layout style</source>
             <translation>Select options dialog layout style</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="713" />
+            <location filename="../src/ui/dialogs/options.py" line="722" />
             <source>Classic uses the original tabbed layout; Modern uses a side panel</source>
             <translation>Classic uses the original tabbed layout; Modern uses a side panel</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="714" />
+            <location filename="../src/ui/dialogs/options.py" line="723" />
             <source>Modern</source>
             <translation>Modern</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="714" />
+            <location filename="../src/ui/dialogs/options.py" line="723" />
             <source>Classic</source>
             <translation>Classic</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="732" />
+            <location filename="../src/ui/dialogs/options.py" line="741" />
             <source>Deletion and Confirmations</source>
             <translation>Deletion and Confirmations</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="737" />
+            <location filename="../src/ui/dialogs/options.py" line="746" />
             <source>Pre-check delete files from disk permanently</source>
             <translation>Pre-check delete files from disk permanently</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="739" />
+            <location filename="../src/ui/dialogs/options.py" line="748" />
             <source>When deleting downloads, permanently remove downloaded files from disk by default.</source>
             <translation>When deleting downloads, permanently remove downloaded files from disk by default.</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="778" />
+            <location filename="../src/ui/dialogs/options.py" line="787" />
             <source>Download Dialogs</source>
             <translation>Download Dialogs</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="783" />
+            <location filename="../src/ui/dialogs/options.py" line="792" />
             <source>Silent download mode (start immediately without showing any dialogs)</source>
             <translation>Silent download mode (start immediately without showing any dialogs)</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="784" />
+            <location filename="../src/ui/dialogs/options.py" line="793" />
             <source>When enabled, downloads start and finish silently in the background without showing Start, Progress, or Complete popup dialogs</source>
             <translation>When enabled, downloads start and finish silently in the background without showing Start, Progress, or Complete popup dialogs</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="793" />
+            <location filename="../src/ui/dialogs/options.py" line="802" />
             <source>Show start download dialog</source>
             <translation>Show start download dialog</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="794" />
+            <location filename="../src/ui/dialogs/options.py" line="803" />
             <source>Show confirmation and destination dialog before starting a download</source>
             <translation>Show confirmation and destination dialog before starting a download</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="798" />
+            <location filename="../src/ui/dialogs/options.py" line="807" />
             <source>Start downloading immediately while showing start dialog (early download)</source>
             <translation>Start downloading immediately while showing start dialog (early download)</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="799" />
+            <location filename="../src/ui/dialogs/options.py" line="808" />
             <source>Begin downloading the file in the background while the start dialog is open (like IDM). If you cancel, the partial file is deleted.</source>
             <translation>Begin downloading the file in the background while the start dialog is open (like IDM). If you cancel, the partial file is deleted.</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="803" />
+            <location filename="../src/ui/dialogs/options.py" line="812" />
             <source>Show download progress dialog</source>
             <translation>Show download progress dialog</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="818" />
-            <location filename="../src/ui/dialogs/options.py" line="804" />
+            <location filename="../src/ui/dialogs/options.py" line="827" />
+            <location filename="../src/ui/dialogs/options.py" line="813" />
             <source>Show popup progress dialog during active file transfer</source>
             <translation>Show popup progress dialog during active file transfer</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="808" />
+            <location filename="../src/ui/dialogs/options.py" line="817" />
             <source>Show download complete dialog</source>
             <translation>Show download complete dialog</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="809" />
+            <location filename="../src/ui/dialogs/options.py" line="818" />
             <source>Show popup completion window when a file finishes downloading</source>
             <translation>Show popup completion window when a file finishes downloading</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="813" />
+            <location filename="../src/ui/dialogs/options.py" line="822" />
             <source>Show download complete dialog for downloads in queues</source>
             <translation>Show download complete dialog for downloads in queues</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="814" />
+            <location filename="../src/ui/dialogs/options.py" line="823" />
             <source>Show completion dialog for individual files inside download queues (Default: Disabled to prevent popup spam)</source>
             <translation>Show completion dialog for individual files inside download queues (Default: Disabled to prevent popup spam)</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="819" />
+            <location filename="../src/ui/dialogs/options.py" line="828" />
             <source>Show popup progress dialog during active file transfer (Requires 'Show start download dialog' to be enabled)</source>
             <translation>Show popup progress dialog during active file transfer (Requires 'Show start download dialog' to be enabled)</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="820" />
+            <location filename="../src/ui/dialogs/options.py" line="829" />
             <source>Show popup progress dialog during active file transfer (Disabled when Silent Download is enabled)</source>
             <translation>Show popup progress dialog during active file transfer (Disabled when Silent Download is enabled)</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="851" />
+            <location filename="../src/ui/dialogs/options.py" line="860" />
             <source>Notifications</source>
             <translation>Notifications</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="856" />
+            <location filename="../src/ui/dialogs/options.py" line="865" />
             <source>Show system notification when download completes</source>
             <translation>Show system notification when download completes</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="863" />
+            <location filename="../src/ui/dialogs/options.py" line="872" />
             <source>Send an XDG standard desktop notification when a download completes</source>
             <translation>Send an XDG standard desktop notification when a download completes</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="870" />
+            <location filename="../src/ui/dialogs/options.py" line="879" />
             <source>Engine and Connection Settings</source>
             <translation>Engine and Connection Settings</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="964" />
-            <location filename="../src/ui/dialogs/options.py" line="876" />
+            <location filename="../src/ui/dialogs/options.py" line="973" />
+            <location filename="../src/ui/dialogs/options.py" line="885" />
             <source>Active Engine: Checking...</source>
             <translation>Active Engine: Checking...</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="878" />
+            <location filename="../src/ui/dialogs/options.py" line="887" />
             <source>Connection status and backend binary for Aria2 download engine</source>
             <translation>Connection status and backend binary for Aria2 download engine</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="883" />
+            <location filename="../src/ui/dialogs/options.py" line="892" />
             <source>Max Split Connections (threads):</source>
             <translation>Max Split Connections (threads):</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="892" />
-            <location filename="../src/ui/dialogs/options.py" line="884" />
+            <location filename="../src/ui/dialogs/options.py" line="901" />
+            <location filename="../src/ui/dialogs/options.py" line="893" />
             <source>Default number of parallel split connections / threads per download (1-32). Default: 8</source>
             <translation>Default number of parallel split connections / threads per download (1-32). Default: 8</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="925" />
+            <location filename="../src/ui/dialogs/options.py" line="934" />
             <source>Startup and Integration</source>
             <translation>Startup and Integration</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="930" />
+            <location filename="../src/ui/dialogs/options.py" line="939" />
             <source>Launch Bengal DM on system startup</source>
             <translation>Launch Bengal DM on system startup</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="932" />
+            <location filename="../src/ui/dialogs/options.py" line="941" />
             <source>Automatically launch Bengal Download Manager on system boot</source>
             <translation>Automatically launch Bengal Download Manager on system boot</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="935" />
+            <location filename="../src/ui/dialogs/options.py" line="944" />
             <source>Start minimized in system tray on system startup</source>
             <translation>Start minimized in system tray on system startup</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="939" />
+            <location filename="../src/ui/dialogs/options.py" line="948" />
             <source>Launch hidden in system tray when autostarting</source>
             <translation>Launch hidden in system tray when autostarting</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="967" />
+            <location filename="../src/ui/dialogs/options.py" line="976" />
             <source>Fallback (Custom Python)</source>
             <translation>Fallback (Custom Python)</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="972" />
+            <location filename="../src/ui/dialogs/options.py" line="981" />
             <source>Aria2 Connected (v%1)</source>
             <translation>Aria2 Connected (v%1)</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="976" />
+            <location filename="../src/ui/dialogs/options.py" line="985" />
             <source>Aria2 Not Installed (Python Engine Active)</source>
             <translation>Aria2 Not Installed (Python Engine Active)</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="978" />
+            <location filename="../src/ui/dialogs/options.py" line="987" />
             <source>Offline (Python Fallback Active)</source>
             <translation>Offline (Python Fallback Active)</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="982" />
+            <location filename="../src/ui/dialogs/options.py" line="991" />
             <source>Not found</source>
             <translation>Not found</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="983" />
+            <location filename="../src/ui/dialogs/options.py" line="992" />
             <source>Active Engine:</source>
             <translation>Active Engine:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="983" />
+            <location filename="../src/ui/dialogs/options.py" line="992" />
             <source>Binary:</source>
             <translation>Binary:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1010" />
+            <location filename="../src/ui/dialogs/options.py" line="1019" />
             <source>Categories, file types, folders</source>
             <translation>Categories, file types, folders</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1019" />
+            <location filename="../src/ui/dialogs/options.py" line="1028" />
             <source>Save To...</source>
             <translation>Save To...</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1025" />
+            <location filename="../src/ui/dialogs/options.py" line="1034" />
             <source>Category</source>
             <translation>Category</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1030" />
+            <location filename="../src/ui/dialogs/options.py" line="1039" />
             <source>Compressed</source>
             <translation>Compressed</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1031" />
+            <location filename="../src/ui/dialogs/options.py" line="1040" />
             <source>Disk Images</source>
             <translation>Disk Images</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1032" />
+            <location filename="../src/ui/dialogs/options.py" line="1041" />
             <source>Documents</source>
             <translation>Documents</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1034" />
+            <location filename="../src/ui/dialogs/options.py" line="1043" />
             <source>Images</source>
             <translation>Images</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1035" />
+            <location filename="../src/ui/dialogs/options.py" line="1044" />
             <source>Music</source>
             <translation>Music</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1036" />
+            <location filename="../src/ui/dialogs/options.py" line="1045" />
             <source>Programs</source>
             <translation>Programs</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1037" />
+            <location filename="../src/ui/dialogs/options.py" line="1046" />
             <source>Video</source>
             <translation>Video</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1045" />
+            <location filename="../src/ui/dialogs/options.py" line="1054" />
             <source>Select category to configure download routing rules</source>
             <translation>Select category to configure download routing rules</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1049" />
+            <location filename="../src/ui/dialogs/options.py" line="1058" />
             <source>Automatically put in above category the following file types:</source>
             <translation>Automatically put in above category the following file types:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1051" />
+            <location filename="../src/ui/dialogs/options.py" line="1060" />
             <source>Space-separated file extensions automatically assigned to this category</source>
             <translation>Space-separated file extensions automatically assigned to this category</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="2170" />
-            <location filename="../src/ui/dialogs/options.py" line="1055" />
+            <location filename="../src/ui/dialogs/options.py" line="2189" />
+            <location filename="../src/ui/dialogs/options.py" line="1064" />
             <source>Default download directory for "%1" category</source>
             <translation>Default download directory for "%1" category</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1060" />
+            <location filename="../src/ui/dialogs/options.py" line="1069" />
             <source>Default save directory for files in selected category</source>
             <translation>Default save directory for files in selected category</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1088" />
-            <location filename="../src/ui/dialogs/options.py" line="1064" />
+            <location filename="../src/ui/dialogs/options.py" line="1097" />
+            <location filename="../src/ui/dialogs/options.py" line="1073" />
             <source>Browse</source>
             <translation>Browse</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1065" />
+            <location filename="../src/ui/dialogs/options.py" line="1074" />
             <source>Browse folder to set category save directory</source>
             <translation>Browse folder to set category save directory</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1070" />
+            <location filename="../src/ui/dialogs/options.py" line="1079" />
             <source>Change folder for selected category on last selected</source>
             <translation>Change folder for selected category on last selected</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1072" />
+            <location filename="../src/ui/dialogs/options.py" line="1081" />
             <source>Automatically update category directory when selecting a custom folder</source>
             <translation>Automatically update category directory when selecting a custom folder</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1077" />
+            <location filename="../src/ui/dialogs/options.py" line="1086" />
             <source>Temporary / Cache directory</source>
             <translation>Temporary / Cache directory</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1085" />
+            <location filename="../src/ui/dialogs/options.py" line="1094" />
             <source>Temporary and cache directory used for downloading chunks, video stream fragments, and incomplete downloads before merging</source>
             <translation>Temporary and cache directory used for downloading chunks, video stream fragments, and incomplete downloads before merging</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1089" />
+            <location filename="../src/ui/dialogs/options.py" line="1098" />
             <source>Browse folder for temporary chunk and cache storage</source>
             <translation>Browse folder for temporary chunk and cache storage</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1123" />
+            <location filename="../src/ui/dialogs/options.py" line="1132" />
             <source>No proxy / Get from system</source>
             <translation>No proxy / Get from system</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1124" />
+            <location filename="../src/ui/dialogs/options.py" line="1133" />
             <source>Connect directly to the internet without using a custom proxy</source>
             <translation>Connect directly to the internet without using a custom proxy</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1129" />
+            <location filename="../src/ui/dialogs/options.py" line="1138" />
             <source>Manual proxy configuration</source>
             <translation>Manual proxy configuration</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1130" />
+            <location filename="../src/ui/dialogs/options.py" line="1139" />
             <source>Route all download traffic through a custom HTTP or HTTPS proxy server</source>
             <translation>Route all download traffic through a custom HTTP or HTTPS proxy server</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1145" />
+            <location filename="../src/ui/dialogs/options.py" line="1154" />
             <source>HTTP</source>
             <translation>HTTP</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1146" />
+            <location filename="../src/ui/dialogs/options.py" line="1155" />
             <source>Use HTTP proxy protocol</source>
             <translation>Use HTTP proxy protocol</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1148" />
+            <location filename="../src/ui/dialogs/options.py" line="1157" />
             <source>HTTPS</source>
             <translation>HTTPS</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1149" />
+            <location filename="../src/ui/dialogs/options.py" line="1158" />
             <source>Use secure HTTPS proxy protocol</source>
             <translation>Use secure HTTPS proxy protocol</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1151" />
+            <location filename="../src/ui/dialogs/options.py" line="1160" />
             <source>SOCKS4</source>
             <translation>SOCKS4</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1152" />
+            <location filename="../src/ui/dialogs/options.py" line="1161" />
             <source>Use SOCKS4 proxy protocol (user identity only)</source>
             <translation>Use SOCKS4 proxy protocol (user identity only)</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1154" />
+            <location filename="../src/ui/dialogs/options.py" line="1163" />
             <source>SOCKS5</source>
             <translation>SOCKS5</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1155" />
+            <location filename="../src/ui/dialogs/options.py" line="1164" />
             <source>Use SOCKS5 proxy protocol (with optional user/password authentication)</source>
             <translation>Use SOCKS5 proxy protocol (with optional user/password authentication)</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1163" />
+            <location filename="../src/ui/dialogs/options.py" line="1172" />
             <source>Type:</source>
             <translation>Type:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1164" />
+            <location filename="../src/ui/dialogs/options.py" line="1173" />
             <source>Select proxy protocol type</source>
             <translation>Select proxy protocol type</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1175" />
+            <location filename="../src/ui/dialogs/options.py" line="1184" />
             <source>Proxy host:</source>
             <translation>Proxy host:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1176" />
+            <location filename="../src/ui/dialogs/options.py" line="1185" />
             <source>Hostname or IP address of the proxy server</source>
             <translation>Hostname or IP address of the proxy server</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1179" />
+            <location filename="../src/ui/dialogs/options.py" line="1188" />
             <source>Hostname or IP address of proxy server (e.g. 127.0.0.1 or proxy.example.com)</source>
             <translation>Hostname or IP address of proxy server (e.g. 127.0.0.1 or proxy.example.com)</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1510" />
-            <location filename="../src/ui/dialogs/options.py" line="1184" />
+            <location filename="../src/ui/dialogs/options.py" line="1529" />
+            <location filename="../src/ui/dialogs/options.py" line="1193" />
             <source>Port:</source>
             <translation>Port:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1185" />
+            <location filename="../src/ui/dialogs/options.py" line="1194" />
             <source>Port number of the proxy server (1-65535)</source>
             <translation>Port number of the proxy server (1-65535)</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1190" />
+            <location filename="../src/ui/dialogs/options.py" line="1199" />
             <source>Port number of proxy server (1-65535)</source>
             <translation>Port number of proxy server (1-65535)</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1959" />
-            <location filename="../src/ui/dialogs/options.py" line="1198" />
+            <location filename="../src/ui/dialogs/options.py" line="1978" />
+            <location filename="../src/ui/dialogs/options.py" line="1207" />
             <source>Authentication required</source>
             <translation>Authentication required</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1199" />
+            <location filename="../src/ui/dialogs/options.py" line="1208" />
             <source>Enable username and password credentials for proxy authentication</source>
             <translation>Enable username and password credentials for proxy authentication</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1206" />
+            <location filename="../src/ui/dialogs/options.py" line="1215" />
             <source>Username:</source>
             <translation>Username:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1961" />
-            <location filename="../src/ui/dialogs/options.py" line="1207" />
+            <location filename="../src/ui/dialogs/options.py" line="1980" />
+            <location filename="../src/ui/dialogs/options.py" line="1216" />
             <source>Username for proxy authentication</source>
             <translation>Username for proxy authentication</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1963" />
-            <location filename="../src/ui/dialogs/options.py" line="1210" />
+            <location filename="../src/ui/dialogs/options.py" line="1982" />
+            <location filename="../src/ui/dialogs/options.py" line="1219" />
             <source>Username for proxy server authentication</source>
             <translation>Username for proxy server authentication</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1215" />
+            <location filename="../src/ui/dialogs/options.py" line="1224" />
             <source>Password:</source>
             <translation>Password:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1965" />
-            <location filename="../src/ui/dialogs/options.py" line="1216" />
+            <location filename="../src/ui/dialogs/options.py" line="1984" />
+            <location filename="../src/ui/dialogs/options.py" line="1225" />
             <source>Password for proxy authentication</source>
             <translation>Password for proxy authentication</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1968" />
-            <location filename="../src/ui/dialogs/options.py" line="1220" />
+            <location filename="../src/ui/dialogs/options.py" line="1987" />
+            <location filename="../src/ui/dialogs/options.py" line="1229" />
             <source>Password for proxy server authentication</source>
             <translation>Password for proxy server authentication</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1245" />
+            <location filename="../src/ui/dialogs/options.py" line="1254" />
             <source>Country flag</source>
             <translation>Country flag</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1252" />
+            <location filename="../src/ui/dialogs/options.py" line="1261" />
             <source>Proxy status: Not checked</source>
             <translation>Proxy status: Not checked</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1270" />
+            <location filename="../src/ui/dialogs/options.py" line="1279" />
             <source>Test Proxy</source>
             <translation>Test Proxy</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1280" />
+            <location filename="../src/ui/dialogs/options.py" line="1289" />
             <source>Verify connection and detect external IP and country using this proxy</source>
             <translation>Verify connection and detect external IP and country using this proxy</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1380" />
+            <location filename="../src/ui/dialogs/options.py" line="1389" />
             <source>&lt;b&gt;Bengal Download Manager Integration Module&lt;/b&gt;</source>
             <translation>&lt;b&gt;Bengal Download Manager Integration Module&lt;/b&gt;</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1385" />
+            <location filename="../src/ui/dialogs/options.py" line="1394" />
             <source>Browser Integration Overview</source>
             <translation>Browser Integration Overview</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1391" />
+            <location filename="../src/ui/dialogs/options.py" line="1400" />
             <source>The Bengal DM browser extension captures downloads directly from your browser and sends them to Bengal Download Manager for high-speed multi-threaded acceleration.</source>
             <translation>The Bengal DM browser extension captures downloads directly from your browser and sends them to Bengal Download Manager for high-speed multi-threaded acceleration.</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1397" />
+            <location filename="../src/ui/dialogs/options.py" line="1406" />
             <source>• One-click automatic download interception
 • Media sniffer for online audio and video streams
 • Right-click context menu to download links or selection
@@ -2261,163 +2281,173 @@
 • Configurable file type filtering and bypass lists</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1404" />
+            <location filename="../src/ui/dialogs/options.py" line="1413" />
             <source>Get Browser Extension</source>
             <translation>Get Browser Extension</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1409" />
+            <location filename="../src/ui/dialogs/options.py" line="1418" />
             <source>Install the extension directly in your preferred browser:</source>
             <translation>Install the extension directly in your preferred browser:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1419" />
+            <location filename="../src/ui/dialogs/options.py" line="1428" />
             <source> GitHub Releases</source>
             <translation> GitHub Releases</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1423" />
+            <location filename="../src/ui/dialogs/options.py" line="1432" />
             <source>Open GitHub Releases page to download extension package (.xpi / .zip)</source>
             <translation>Open GitHub Releases page to download extension package (.xpi / .zip)</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1426" />
+            <location filename="../src/ui/dialogs/options.py" line="1435" />
             <source> Firefox Store</source>
             <translation> Firefox Store</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1430" />
+            <location filename="../src/ui/dialogs/options.py" line="1439" />
             <source>Open Mozilla Firefox Add-ons Store page</source>
             <translation>Open Mozilla Firefox Add-ons Store page</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1433" />
-            <source> Chrome (Coming Soon)</source>
-            <translation> Chrome (Coming Soon)</translation>
+            <location filename="../src/ui/dialogs/options.py" line="1442" />
+            <source> Chrome Web Store</source>
+            <translation> Chrome Web Store</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1437" />
-            <source>Chrome Web Store integration is coming soon</source>
-            <translation>Chrome Web Store integration is coming soon</translation>
+            <location filename="../src/ui/dialogs/options.py" line="1446" />
+            <source>Open Chrome Web Store page for Bengal DM Connector</source>
+            <translation>Open Chrome Web Store page for Bengal DM Connector</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1447" />
+            <location filename="../src/ui/dialogs/options.py" line="1449" />
+            <source> Edge Store</source>
+            <translation> Edge Store</translation>
+        </message>
+        <message>
+            <location filename="../src/ui/dialogs/options.py" line="1453" />
+            <source>Open Microsoft Edge Add-ons Store page for Bengal DM Connector</source>
+            <translation>Open Microsoft Edge Add-ons Store page for Bengal DM Connector</translation>
+        </message>
+        <message>
+            <location filename="../src/ui/dialogs/options.py" line="1466" />
             <source>&lt;i&gt;Note: To configure Aria2 RPC authentication token or local IPC port, open the &lt;b&gt;Aria2 / RPC&lt;/b&gt; tab.&lt;/i&gt;</source>
             <translation>&lt;i&gt;Note: To configure Aria2 RPC authentication token or local IPC port, open the &lt;b&gt;Aria2 / RPC&lt;/b&gt; tab.&lt;/i&gt;</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1476" />
+            <location filename="../src/ui/dialogs/options.py" line="1495" />
             <source>&lt;b&gt;Aria2 RPC &amp; IPC Connection Settings&lt;/b&gt;</source>
             <translation>&lt;b&gt;Aria2 RPC &amp; IPC Connection Settings&lt;/b&gt;</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1482" />
+            <location filename="../src/ui/dialogs/options.py" line="1501" />
             <source>Aria2 RPC Daemon Settings</source>
             <translation>Aria2 RPC Daemon Settings</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1488" />
+            <location filename="../src/ui/dialogs/options.py" line="1507" />
             <source>Protocol:</source>
             <translation>Protocol:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1491" />
+            <location filename="../src/ui/dialogs/options.py" line="1510" />
             <source>Communication protocol for connecting to Aria2 RPC daemon</source>
             <translation>Communication protocol for connecting to Aria2 RPC daemon</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1515" />
+            <location filename="../src/ui/dialogs/options.py" line="1534" />
             <source>Port number for Aria2 RPC daemon (default 56800)</source>
             <translation>Port number for Aria2 RPC daemon (default 56800)</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1519" />
+            <location filename="../src/ui/dialogs/options.py" line="1538" />
             <source>Secret Token:</source>
             <translation>Secret Token:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1522" />
+            <location filename="../src/ui/dialogs/options.py" line="1541" />
             <source>Optional secret token</source>
             <translation>Optional secret token</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1525" />
+            <location filename="../src/ui/dialogs/options.py" line="1544" />
             <source>Secret authentication token for Aria2 RPC requests</source>
             <translation>Secret authentication token for Aria2 RPC requests</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1529" />
+            <location filename="../src/ui/dialogs/options.py" line="1548" />
             <source>Show Token</source>
             <translation>Show Token</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1530" />
+            <location filename="../src/ui/dialogs/options.py" line="1549" />
             <source>Toggle secret token text visibility</source>
             <translation>Toggle secret token text visibility</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1537" />
+            <location filename="../src/ui/dialogs/options.py" line="1556" />
             <source>Extension IPC Settings</source>
             <translation>Extension IPC Settings</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1542" />
+            <location filename="../src/ui/dialogs/options.py" line="1561" />
             <source>IPC Port:</source>
             <translation>IPC Port:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1549" />
+            <location filename="../src/ui/dialogs/options.py" line="1568" />
             <source>Local IPC port for browser extension downloads. Change if 56900 is in use.</source>
             <translation>Local IPC port for browser extension downloads. Change if 56900 is in use.</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1565" />
+            <location filename="../src/ui/dialogs/options.py" line="1584" />
             <source>Local TCP port used by browser extensions to transmit downloads. Change if 56900 is in use.</source>
             <translation>Local TCP port used by browser extensions to transmit downloads. Change if 56900 is in use.</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1593" />
+            <location filename="../src/ui/dialogs/options.py" line="1612" />
             <source>Browser Integration and Auto-Start</source>
             <translation>Browser Integration and Auto-Start</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1598" />
+            <location filename="../src/ui/dialogs/options.py" line="1617" />
             <source>Auto-start media downloads when sent from browser</source>
             <translation>Auto-start media downloads when sent from browser</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1599" />
+            <location filename="../src/ui/dialogs/options.py" line="1618" />
             <source>Automatically analyze and start downloading media streams sent from browser without extra confirmation</source>
             <translation>Automatically analyze and start downloading media streams sent from browser without extra confirmation</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1603" />
+            <location filename="../src/ui/dialogs/options.py" line="1622" />
             <source>Auto-check and update media engine on startup</source>
             <translation>Auto-check and update media engine on startup</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1604" />
+            <location filename="../src/ui/dialogs/options.py" line="1623" />
             <source>Automatically check for missing media engine dependencies (yt-dlp, ffmpeg, deno, AtomicParsley) and update them on application launch</source>
             <translation>Automatically check for missing media engine dependencies (yt-dlp, ffmpeg, deno, AtomicParsley) and update them on application launch</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1614" />
+            <location filename="../src/ui/dialogs/options.py" line="1633" />
             <source>Quality preset:</source>
             <translation>Quality preset:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1619" />
-            <location filename="../src/ui/dialogs/options.py" line="1615" />
+            <location filename="../src/ui/dialogs/options.py" line="1638" />
+            <location filename="../src/ui/dialogs/options.py" line="1634" />
             <source>Default quality preset to select when auto-starting media downloads</source>
             <translation>Default quality preset to select when auto-starting media downloads</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1643" />
+            <location filename="../src/ui/dialogs/options.py" line="1662" />
             <source>Video codec:</source>
             <translation>Video codec:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1645" />
+            <location filename="../src/ui/dialogs/options.py" line="1664" />
             <source>Preferred video codec stream from YouTube and video platforms.
 • Auto (Default): Downloads the best available codec stream.
 • AV1: Next-generation high-efficiency video codec (av01).
@@ -2430,12 +2460,12 @@
 • VP9: High-efficiency open video codec standard for YouTube / WebM (vp9).</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1668" />
+            <location filename="../src/ui/dialogs/options.py" line="1687" />
             <source>Video format:</source>
             <translation>Video format:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1670" />
+            <location filename="../src/ui/dialogs/options.py" line="1689" />
             <source>Output container format for downloaded videos.
 • Auto: Downloads the site's native container (fastest, no extra conversion).
 • MKV: Universal container, supports all codecs.
@@ -2446,12 +2476,12 @@
 • MP4 / WebM: Converts to target format via FFmpeg if needed.</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1692" />
+            <location filename="../src/ui/dialogs/options.py" line="1711" />
             <source>Audio format:</source>
             <translation>Audio format:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1694" />
+            <location filename="../src/ui/dialogs/options.py" line="1713" />
             <source>Output format for audio-only downloads.
 • Auto: Downloads the site's native audio stream (fastest).
 • Opus / MP3 / AAC / etc.: Converts to target format via FFmpeg if needed.</source>
@@ -2460,82 +2490,82 @@
 • Opus / MP3 / AAC / etc.: Converts to target format via FFmpeg if needed.</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1720" />
+            <location filename="../src/ui/dialogs/options.py" line="1739" />
             <source>Authentication and Cookie Vault Defaults</source>
             <translation>Authentication and Cookie Vault Defaults</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1726" />
+            <location filename="../src/ui/dialogs/options.py" line="1745" />
             <source>Cookie:</source>
             <translation>Cookie:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1727" />
+            <location filename="../src/ui/dialogs/options.py" line="1746" />
             <source>Select cookie authentication strategy for media sites</source>
             <translation>Select cookie authentication strategy for media sites</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1732" />
+            <location filename="../src/ui/dialogs/options.py" line="1751" />
             <source>Select cookie authentication source (Netscape file or none)</source>
             <translation>Select cookie authentication source (Netscape file or none)</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1744" />
+            <location filename="../src/ui/dialogs/options.py" line="1763" />
             <source>Netscape cookies.txt Path:</source>
             <translation>Netscape cookies.txt Path:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1745" />
+            <location filename="../src/ui/dialogs/options.py" line="1764" />
             <source>File path to exported Netscape format cookies.txt</source>
             <translation>File path to exported Netscape format cookies.txt</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1749" />
+            <location filename="../src/ui/dialogs/options.py" line="1768" />
             <source>Path to exported Netscape cookies.txt file...</source>
             <translation>Path to exported Netscape cookies.txt file...</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1750" />
+            <location filename="../src/ui/dialogs/options.py" line="1769" />
             <source>Path to exported Netscape format cookies.txt file on disk</source>
             <translation>Path to exported Netscape format cookies.txt file on disk</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1758" />
+            <location filename="../src/ui/dialogs/options.py" line="1777" />
             <source>Browse...</source>
             <translation>Browse...</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1760" />
+            <location filename="../src/ui/dialogs/options.py" line="1779" />
             <source>Browse filesystem for exported cookies.txt file</source>
             <translation>Browse filesystem for exported cookies.txt file</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1764" />
+            <location filename="../src/ui/dialogs/options.py" line="1783" />
             <source>Clear</source>
             <translation>Clear</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1766" />
+            <location filename="../src/ui/dialogs/options.py" line="1785" />
             <source>Clear current cookies.txt file path</source>
             <translation>Clear current cookies.txt file path</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1773" />
+            <location filename="../src/ui/dialogs/options.py" line="1792" />
             <source>&lt;i&gt;Authenticated cookies bypass bot verification ("Sign in to confirm you're not a bot"), rate limits, and unlock premium/member-only streams. Learn how to export and configure cookies in the &lt;a href="https://github.com/tazihad/bengal-download-manager/blob/main/docs/COOKIES_GUIDE.md" style="color: #3498db; text-decoration: underline;"&gt;How to Use Cookies Guide on GitHub&lt;/a&gt;.&lt;/i&gt;</source>
             <translation>&lt;i&gt;Authenticated cookies bypass bot verification ("Sign in to confirm you're not a bot"), rate limits, and unlock premium/member-only streams. Learn how to export and configure cookies in the &lt;a href="https://github.com/tazihad/bengal-download-manager/blob/main/docs/COOKIES_GUIDE.md" style="color: #3498db; text-decoration: underline;"&gt;How to Use Cookies Guide on GitHub&lt;/a&gt;.&lt;/i&gt;</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1791" />
+            <location filename="../src/ui/dialogs/options.py" line="1810" />
             <source>YouTube Extractor Engine Settings</source>
             <translation>YouTube Extractor Engine Settings</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1797" />
+            <location filename="../src/ui/dialogs/options.py" line="1816" />
             <source>YouTube Player Client:</source>
             <translation>YouTube Player Client:</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1799" />
+            <location filename="../src/ui/dialogs/options.py" line="1818" />
             <source>YouTube player client(s) passed to yt-dlp via --extractor-args youtube:player_client=...
 • 'auto': Automatically uses resilient multi-client fallback (mweb, android, ios, web_creator, tv, web) to bypass bot verification and SABR blocks.
 • Custom clients or comma-separated lists (e.g. 'android,ios', 'mweb', 'web') can be entered manually.</source>
@@ -2544,165 +2574,165 @@
 • Custom clients or comma-separated lists (e.g. 'android,ios', 'mweb', 'web') can be entered manually.</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1808" />
+            <location filename="../src/ui/dialogs/options.py" line="1827" />
             <source>e.g. auto, android, web, ios, tv, mweb...</source>
             <translation>e.g. auto, android, web, ios, tv, mweb...</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1814" />
+            <location filename="../src/ui/dialogs/options.py" line="1833" />
             <source>Reset</source>
             <translation>Reset</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1816" />
+            <location filename="../src/ui/dialogs/options.py" line="1835" />
             <source>Reset YouTube player client to 'auto'</source>
             <translation>Reset YouTube player client to 'auto'</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1824" />
+            <location filename="../src/ui/dialogs/options.py" line="1843" />
             <source>YouTube Proof of Origin (PO Token) Auto-Solver</source>
             <translation>YouTube Proof of Origin (PO Token) Auto-Solver</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1829" />
+            <location filename="../src/ui/dialogs/options.py" line="1848" />
             <source>Enable YouTube Proof of Origin (PO Token) auto-solver</source>
             <translation>Enable YouTube Proof of Origin (PO Token) auto-solver</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1830" />
+            <location filename="../src/ui/dialogs/options.py" line="1849" />
             <source>Automatically solves YouTube BotGuard challenges and Proof-of-Origin tokens via Deno/Node.js engine and bgutil</source>
             <translation>Automatically solves YouTube BotGuard challenges and Proof-of-Origin tokens via Deno/Node.js engine and bgutil</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1841" />
+            <location filename="../src/ui/dialogs/options.py" line="1860" />
             <source>&lt;i&gt;Proof of Origin (PO) tokens bypass YouTube "Sign in to confirm you're not a bot" challenges and streaming throttling. Bengal DM automatically uses the &lt;b&gt;Deno&lt;/b&gt; engine (available in Options &gt; Media Downloader Tools) or Node.js to solve tokens locally without manual configuration. Learn more in the &lt;a href="https://github.com/yt-dlp/yt-dlp/wiki/PO-Token-Guide" style="color: #3498db; text-decoration: underline;"&gt;yt-dlp PO Token Guide&lt;/a&gt;.&lt;/i&gt;</source>
             <translation>&lt;i&gt;Proof of Origin (PO) tokens bypass YouTube "Sign in to confirm you're not a bot" challenges and streaming throttling. Bengal DM automatically uses the &lt;b&gt;Deno&lt;/b&gt; engine (available in Options &gt; Media Downloader Tools) or Node.js to solve tokens locally without manual configuration. Learn more in the &lt;a href="https://github.com/yt-dlp/yt-dlp/wiki/PO-Token-Guide" style="color: #3498db; text-decoration: underline;"&gt;yt-dlp PO Token Guide&lt;/a&gt;.&lt;/i&gt;</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1899" />
+            <location filename="../src/ui/dialogs/options.py" line="1918" />
             <source>⚪ PO Token Auto-Solver disabled (yt-dlp will run with --extractor-args youtube:fetch_pot=never)</source>
             <translation>⚪ PO Token Auto-Solver disabled (yt-dlp will run with --extractor-args youtube:fetch_pot=never)</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1906" />
+            <location filename="../src/ui/dialogs/options.py" line="1925" />
             <source>🟢 Active: Deno Engine (%1) ready for automatic PO token generation.</source>
             <translation>🟢 Active: Deno Engine (%1) ready for automatic PO token generation.</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1909" />
+            <location filename="../src/ui/dialogs/options.py" line="1928" />
             <source>🟢 Active: System Node.js (%1) ready for automatic PO token generation.</source>
             <translation>🟢 Active: System Node.js (%1) ready for automatic PO token generation.</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1912" />
+            <location filename="../src/ui/dialogs/options.py" line="1931" />
             <source>🟢 Active: Local bgutil POT Daemon (%1) detected.</source>
             <translation>🟢 Active: Local bgutil POT Daemon (%1) detected.</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1915" />
+            <location filename="../src/ui/dialogs/options.py" line="1934" />
             <source>🟡 Deno is not installed yet. Install Deno via 'Options &gt; Media Downloader Tools' (or install Node.js) for full PO token support.</source>
             <translation>🟡 Deno is not installed yet. Install Deno via 'Options &gt; Media Downloader Tools' (or install Node.js) for full PO token support.</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1948" />
+            <location filename="../src/ui/dialogs/options.py" line="1967" />
             <source>User identity required (SOCKS4)</source>
             <translation>User identity required (SOCKS4)</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1952" />
-            <location filename="../src/ui/dialogs/options.py" line="1950" />
+            <location filename="../src/ui/dialogs/options.py" line="1971" />
+            <location filename="../src/ui/dialogs/options.py" line="1969" />
             <source>User identity for SOCKS4 proxy</source>
             <translation>User identity for SOCKS4 proxy</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1957" />
-            <location filename="../src/ui/dialogs/options.py" line="1954" />
+            <location filename="../src/ui/dialogs/options.py" line="1976" />
+            <location filename="../src/ui/dialogs/options.py" line="1973" />
             <source>SOCKS4 proxy protocol does not support password authentication</source>
             <translation>SOCKS4 proxy protocol does not support password authentication</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="1956" />
+            <location filename="../src/ui/dialogs/options.py" line="1975" />
             <source>Not supported by SOCKS4</source>
             <translation>Not supported by SOCKS4</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="2020" />
+            <location filename="../src/ui/dialogs/options.py" line="2039" />
             <source>Proxy status: Host is empty</source>
             <translation>Proxy status: Host is empty</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="2024" />
+            <location filename="../src/ui/dialogs/options.py" line="2043" />
             <source>Enter proxy host to test connection</source>
             <translation>Enter proxy host to test connection</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="2029" />
+            <location filename="../src/ui/dialogs/options.py" line="2048" />
             <source>Proxy status: Waiting to test...</source>
             <translation>Proxy status: Waiting to test...</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="2047" />
+            <location filename="../src/ui/dialogs/options.py" line="2066" />
             <source>Testing proxy...</source>
             <translation>Testing proxy...</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="2051" />
-            <location filename="../src/ui/dialogs/options.py" line="2049" />
+            <location filename="../src/ui/dialogs/options.py" line="2070" />
+            <location filename="../src/ui/dialogs/options.py" line="2068" />
             <source>Testing connection through configured proxy...</source>
             <translation>Testing connection through configured proxy...</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="2072" />
+            <location filename="../src/ui/dialogs/options.py" line="2091" />
             <source>Unknown Country</source>
             <translation>Unknown Country</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="2076" />
+            <location filename="../src/ui/dialogs/options.py" line="2095" />
             <source>Proxy is working</source>
             <translation>Proxy is working</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="2078" />
+            <location filename="../src/ui/dialogs/options.py" line="2097" />
             <source>Proxy connection verified successfully</source>
             <translation>Proxy connection verified successfully</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="2089" />
+            <location filename="../src/ui/dialogs/options.py" line="2108" />
             <source>Proxy error</source>
             <translation>Proxy error</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="2091" />
+            <location filename="../src/ui/dialogs/options.py" line="2110" />
             <source>Connection failed</source>
             <translation>Connection failed</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="2185" />
+            <location filename="../src/ui/dialogs/options.py" line="2204" />
             <source>Select Directory</source>
             <translation>Select Directory</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="2357" />
+            <location filename="../src/ui/dialogs/options.py" line="2376" />
             <source>UI Scale</source>
             <translation>UI Scale</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="2359" />
+            <location filename="../src/ui/dialogs/options.py" line="2378" />
             <source>Language</source>
             <translation>Language</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="2362" />
+            <location filename="../src/ui/dialogs/options.py" line="2381" />
             <source>and</source>
             <translation>and</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="2363" />
+            <location filename="../src/ui/dialogs/options.py" line="2382" />
             <source>{items} setting has been changed. Please restart Bengal Download Manager for all changes to take full effect.</source>
             <translation>{items} setting has been changed. Please restart Bengal Download Manager for all changes to take full effect.</translation>
         </message>
         <message>
-            <location filename="../src/ui/dialogs/options.py" line="2366" />
+            <location filename="../src/ui/dialogs/options.py" line="2385" />
             <source>Restart Required</source>
             <translation>Restart Required</translation>
         </message>
@@ -2770,68 +2800,68 @@
             <translation>A queue with the name '%s' already exists.</translation>
         </message>
         <message>
-            <source>Start download on application startup</source>
-            <translation>Start download on application startup</translation>
+            <source>Periodic synchronization</source>
+            <translation>Periodic synchronization</translation>
         </message>
         <message>
-            <source>min</source>
-            <translation>min</translation>
-        </message>
-        <message>
-            <source>Show desktop system notification when downloads in this queue finish</source>
-            <translation>Show desktop system notification when downloads in this queue finish</translation>
-        </message>
-        <message>
-            <source>hours</source>
-            <translation>hours</translation>
-        </message>
-        <message>
-            <source>One-time downloading</source>
-            <translation>One-time downloading</translation>
-        </message>
-        <message>
-            <source>Once at</source>
-            <translation>Once at</translation>
+            <source>Start download at</source>
+            <translation>Start download at</translation>
         </message>
         <message>
             <source>Daily</source>
             <translation>Daily</translation>
         </message>
         <message>
-            <source>Start again every</source>
-            <translation>Start again every</translation>
-        </message>
-        <message>
-            <source>files at the same time</source>
-            <translation>files at the same time</translation>
-        </message>
-        <message>
-            <source>Stop download at</source>
-            <translation>Stop download at</translation>
+            <source>Start download on application startup</source>
+            <translation>Start download on application startup</translation>
         </message>
         <message>
             <source>Number of retries for each file if downloading failed:</source>
             <translation>Number of retries for each file if downloading failed:</translation>
         </message>
         <message>
-            <source>Periodic synchronization</source>
-            <translation>Periodic synchronization</translation>
+            <source>Show desktop system notification when downloads in this queue finish</source>
+            <translation>Show desktop system notification when downloads in this queue finish</translation>
         </message>
         <message>
-            <source>Show notification when download completes</source>
-            <translation>Show notification when download completes</translation>
+            <source>One-time downloading</source>
+            <translation>One-time downloading</translation>
+        </message>
+        <message>
+            <source>Stop download at</source>
+            <translation>Stop download at</translation>
+        </message>
+        <message>
+            <source>files at the same time</source>
+            <translation>files at the same time</translation>
+        </message>
+        <message>
+            <source>hours</source>
+            <translation>hours</translation>
         </message>
         <message>
             <source>Download</source>
             <translation>Download</translation>
         </message>
         <message>
+            <source>Start again every</source>
+            <translation>Start again every</translation>
+        </message>
+        <message>
+            <source>Show notification when download completes</source>
+            <translation>Show notification when download completes</translation>
+        </message>
+        <message>
+            <source>Once at</source>
+            <translation>Once at</translation>
+        </message>
+        <message>
             <source>Scheduler</source>
             <translation>Scheduler</translation>
         </message>
         <message>
-            <source>Start download at</source>
-            <translation>Start download at</translation>
+            <source>min</source>
+            <translation>min</translation>
         </message>
     </context>
     <context>
@@ -2867,28 +2897,12 @@
     <context>
         <name>Details_panelDialog</name>
         <message>
-            <source>Segments: 0 / 8</source>
-            <translation>Segments: 0 / 8</translation>
+            <source>Live blocks: 480</source>
+            <translation>Live blocks: 480</translation>
         </message>
         <message>
-            <source>Click to open containing folder</source>
-            <translation>Click to open containing folder</translation>
-        </message>
-        <message>
-            <source>Added at: --</source>
-            <translation>Added at: --</translation>
-        </message>
-        <message>
-            <source>Close details panel</source>
-            <translation>Close details panel</translation>
-        </message>
-        <message>
-            <source>0 B / 0 B</source>
-            <translation>0 B / 0 B</translation>
-        </message>
-        <message>
-            <source>Active: 0</source>
-            <translation>Active: 0</translation>
+            <source>0% Idle</source>
+            <translation>0% Idle</translation>
         </message>
         <message>
             <source>Downloaded bytes</source>
@@ -2899,40 +2913,56 @@
             <translation>Failed: 0</translation>
         </message>
         <message>
-            <source>Toggle download details panel</source>
-            <translation>Toggle download details panel</translation>
-        </message>
-        <message>
-            <source>Failed</source>
-            <translation>Failed</translation>
-        </message>
-        <message>
-            <source>0% Idle</source>
-            <translation>0% Idle</translation>
-        </message>
-        <message>
             <source>Active remaining bytes</source>
             <translation>Active remaining bytes</translation>
+        </message>
+        <message>
+            <source>Downloaded: 0 B of 0 B</source>
+            <translation>Downloaded: 0 B of 0 B</translation>
+        </message>
+        <message>
+            <source>Added at: --</source>
+            <translation>Added at: --</translation>
+        </message>
+        <message>
+            <source>Click to open containing folder</source>
+            <translation>Click to open containing folder</translation>
         </message>
         <message>
             <source>ETA --</source>
             <translation>ETA --</translation>
         </message>
         <message>
-            <source>Live blocks: 480</source>
-            <translation>Live blocks: 480</translation>
+            <source>0.00%</source>
+            <translation>0.00%</translation>
+        </message>
+        <message>
+            <source>Close details panel</source>
+            <translation>Close details panel</translation>
+        </message>
+        <message>
+            <source>Failed</source>
+            <translation>Failed</translation>
+        </message>
+        <message>
+            <source>0 B / 0 B</source>
+            <translation>0 B / 0 B</translation>
         </message>
         <message>
             <source>0 B/s</source>
             <translation>0 B/s</translation>
         </message>
         <message>
-            <source>0.00%</source>
-            <translation>0.00%</translation>
+            <source>Segments: 0 / 8</source>
+            <translation>Segments: 0 / 8</translation>
         </message>
         <message>
-            <source>Downloaded: 0 B of 0 B</source>
-            <translation>Downloaded: 0 B of 0 B</translation>
+            <source>Toggle download details panel</source>
+            <translation>Toggle download details panel</translation>
+        </message>
+        <message>
+            <source>Active: 0</source>
+            <translation>Active: 0</translation>
         </message>
     </context>
     <context>
@@ -2940,6 +2970,18 @@
         <message>
             <source>Column width (pixels):</source>
             <translation>Column width (pixels):</translation>
+        </message>
+        <message>
+            <source>Deselect All</source>
+            <translation>Deselect All</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancel</translation>
         </message>
         <message>
             <source>Columns</source>
@@ -2950,51 +2992,59 @@
             <translation>Move Up</translation>
         </message>
         <message>
-            <source>OK</source>
-            <translation>OK</translation>
-        </message>
-        <message>
             <source>Move Down</source>
             <translation>Move Down</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>Cancel</translation>
         </message>
         <message>
             <source>Select All</source>
             <translation>Select All</translation>
         </message>
-        <message>
-            <source>Deselect All</source>
-            <translation>Deselect All</translation>
-        </message>
     </context>
     <context>
         <name>DuplicateDialog</name>
         <message>
-            <source>Restart download from beginning (0%)</source>
-            <translation>Restart download from beginning (0%)</translation>
+            <source>Open destination directory and highlight file</source>
+            <translation>Open destination directory and highlight file</translation>
         </message>
         <message>
-            <source>Restart</source>
-            <translation>Restart</translation>
+            <source>Resume downloading this existing item</source>
+            <translation>Resume downloading this existing item</translation>
+        </message>
+        <message>
+            <source>Restart download and overwrite existing file</source>
+            <translation>Restart download and overwrite existing file</translation>
+        </message>
+        <message>
+            <source>Save as a new copy with an auto-numbered filename</source>
+            <translation>Save as a new copy with an auto-numbered filename</translation>
         </message>
         <message>
             <source>Download Copy</source>
             <translation>Download Copy</translation>
         </message>
         <message>
-            <source>Redownload</source>
-            <translation>Redownload</translation>
+            <source>Restart</source>
+            <translation>Restart</translation>
         </message>
         <message>
-            <source>Open destination directory and highlight file</source>
-            <translation>Open destination directory and highlight file</translation>
+            <source>Resume</source>
+            <translation>Resume</translation>
+        </message>
+        <message>
+            <source>Duplicate Download</source>
+            <translation>Duplicate Download</translation>
+        </message>
+        <message>
+            <source>Download Already Exists</source>
+            <translation>Download Already Exists</translation>
         </message>
         <message>
             <source>Open existing downloaded file</source>
             <translation>Open existing downloaded file</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancel</translation>
         </message>
         <message>
             <source>Cancel and discard this request</source>
@@ -3005,63 +3055,43 @@
             <translation>Open Folder</translation>
         </message>
         <message>
-            <source>Save as a new copy with an auto-numbered filename</source>
-            <translation>Save as a new copy with an auto-numbered filename</translation>
-        </message>
-        <message>
-            <source>Restart download and overwrite existing file</source>
-            <translation>Restart download and overwrite existing file</translation>
-        </message>
-        <message>
-            <source>Duplicate Download</source>
-            <translation>Duplicate Download</translation>
-        </message>
-        <message>
             <source>Open File</source>
             <translation>Open File</translation>
         </message>
         <message>
-            <source>Cancel</source>
-            <translation>Cancel</translation>
+            <source>Redownload</source>
+            <translation>Redownload</translation>
         </message>
         <message>
-            <source>Resume downloading this existing item</source>
-            <translation>Resume downloading this existing item</translation>
-        </message>
-        <message>
-            <source>Download Already Exists</source>
-            <translation>Download Already Exists</translation>
-        </message>
-        <message>
-            <source>Resume</source>
-            <translation>Resume</translation>
+            <source>Restart download from beginning (0%)</source>
+            <translation>Restart download from beginning (0%)</translation>
         </message>
     </context>
     <context>
         <name>RefreshDialog</name>
         <message>
-            <source>Paste</source>
-            <translation>Paste</translation>
-        </message>
-        <message>
             <source>Address:</source>
             <translation>Address:</translation>
         </message>
         <message>
-            <source>Paste from clipboard</source>
-            <translation>Paste from clipboard</translation>
+            <source>Paste</source>
+            <translation>Paste</translation>
         </message>
         <message>
             <source>OK</source>
             <translation>OK</translation>
         </message>
         <message>
-            <source>Refresh download address</source>
-            <translation>Refresh download address</translation>
+            <source>Paste from clipboard</source>
+            <translation>Paste from clipboard</translation>
         </message>
         <message>
             <source>Cancel</source>
             <translation>Cancel</translation>
+        </message>
+        <message>
+            <source>Refresh download address</source>
+            <translation>Refresh download address</translation>
         </message>
     </context>
     <context>
@@ -3086,16 +3116,28 @@
     <context>
         <name>Data_usageDialog</name>
         <message>
-            <source>Daily Activity Breakdown</source>
-            <translation>Daily Activity Breakdown</translation>
+            <source>Today: 0 B</source>
+            <translation>Today: 0 B</translation>
+        </message>
+        <message>
+            <source>Total data downloaded in current month</source>
+            <translation>Total data downloaded in current month</translation>
         </message>
         <message>
             <source>Total data downloaded today</source>
             <translation>Total data downloaded today</translation>
         </message>
         <message>
-            <source>Today: 0 B</source>
-            <translation>Today: 0 B</translation>
+            <source>0 B</source>
+            <translation>0 B</translation>
+        </message>
+        <message>
+            <source>Daily Activity Breakdown</source>
+            <translation>Daily Activity Breakdown</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Close</translation>
         </message>
         <message>
             <source>Data Usage - Current Month</source>
@@ -3105,64 +3147,52 @@
             <source>Only current month</source>
             <translation>Only current month</translation>
         </message>
-        <message>
-            <source>0 B</source>
-            <translation>0 B</translation>
-        </message>
-        <message>
-            <source>Total data downloaded in current month</source>
-            <translation>Total data downloaded in current month</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Close</translation>
-        </message>
     </context>
     <context>
         <name>Add_urlDialog</name>
         <message>
-            <source>Paste</source>
-            <translation>Paste</translation>
-        </message>
-        <message>
-            <source>Media Stream detected (go to Media Downloader)</source>
-            <translation>Media Stream detected (go to Media Downloader)</translation>
-        </message>
-        <message>
             <source>Cancel and close dialog</source>
             <translation>Cancel and close dialog</translation>
+        </message>
+        <message>
+            <source>Batch Download</source>
+            <translation>Batch Download</translation>
         </message>
         <message>
             <source>Enter or paste download address</source>
             <translation>Enter or paste download address</translation>
         </message>
         <message>
-            <source>📁 ~/Downloads</source>
-            <translation>📁 ~/Downloads</translation>
-        </message>
-        <message>
-            <source>Enter or paste the download URL address (HTTP, HTTPS, FTP, or Magnet link)</source>
-            <translation>Enter or paste the download URL address (HTTP, HTTPS, FTP, or Magnet link)</translation>
-        </message>
-        <message>
-            <source>Awaiting URL</source>
-            <translation>Awaiting URL</translation>
-        </message>
-        <message>
             <source>Address:</source>
             <translation>Address:</translation>
-        </message>
-        <message>
-            <source>Paste link from clipboard</source>
-            <translation>Paste link from clipboard</translation>
         </message>
         <message>
             <source>Add download URL</source>
             <translation>Add download URL</translation>
         </message>
         <message>
-            <source>Batch Download</source>
-            <translation>Batch Download</translation>
+            <source>Media Stream detected (go to Media Downloader)</source>
+            <translation>Media Stream detected (go to Media Downloader)</translation>
+        </message>
+        <message>
+            <source>Enter new address to download</source>
+            <translation>Enter new address to download</translation>
+        </message>
+        <message>
+            <source>Paste</source>
+            <translation>Paste</translation>
+        </message>
+        <message>
+            <source>0 B</source>
+            <translation>0 B</translation>
+        </message>
+        <message>
+            <source>Add URL</source>
+            <translation>Add URL</translation>
+        </message>
+        <message>
+            <source>📁 ~/Downloads</source>
+            <translation>📁 ~/Downloads</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -3173,39 +3203,39 @@
             <translation>Download Media</translation>
         </message>
         <message>
-            <source>Add URL</source>
-            <translation>Add URL</translation>
+            <source>Paste link from clipboard</source>
+            <translation>Paste link from clipboard</translation>
         </message>
         <message>
             <source>Batch pattern detected (go to Batch Downloader)</source>
             <translation>Batch pattern detected (go to Batch Downloader)</translation>
         </message>
         <message>
-            <source>0 B</source>
-            <translation>0 B</translation>
+            <source>Awaiting URL</source>
+            <translation>Awaiting URL</translation>
         </message>
         <message>
-            <source>Enter new address to download</source>
-            <translation>Enter new address to download</translation>
+            <source>Enter or paste the download URL address (HTTP, HTTPS, FTP, or Magnet link)</source>
+            <translation>Enter or paste the download URL address (HTTP, HTTPS, FTP, or Magnet link)</translation>
         </message>
     </context>
     <context>
         <name>CompleteDialog</name>
         <message>
-            <source>Close</source>
-            <translation>Close</translation>
+            <source>Close completion dialog</source>
+            <translation>Close completion dialog</translation>
+        </message>
+        <message>
+            <source>Show file in its containing folder</source>
+            <translation>Show file in its containing folder</translation>
         </message>
         <message>
             <source>Open Folder</source>
             <translation>Open Folder</translation>
         </message>
         <message>
-            <source>Choose application to open this file</source>
-            <translation>Choose application to open this file</translation>
-        </message>
-        <message>
-            <source>Click and drag this file directly to any folder, desktop, file manager, or application</source>
-            <translation>Click and drag this file directly to any folder, desktop, file manager, or application</translation>
+            <source>Don</source>
+            <translation>Don</translation>
         </message>
         <message>
             <source>Disable completion dialog popup for future downloads</source>
@@ -3216,36 +3246,40 @@
             <translation>Open</translation>
         </message>
         <message>
-            <source>Your file has been downloaded successfully and is ready to use.</source>
-            <translation>Your file has been downloaded successfully and is ready to use.</translation>
+            <source>Download Completed</source>
+            <translation>Download Completed</translation>
         </message>
         <message>
-            <source>Don</source>
-            <translation>Don</translation>
+            <source>Choose application to open this file</source>
+            <translation>Choose application to open this file</translation>
         </message>
         <message>
-            <source>Open downloaded file with default application</source>
-            <translation>Open downloaded file with default application</translation>
-        </message>
-        <message>
-            <source>Show file in its containing folder</source>
-            <translation>Show file in its containing folder</translation>
+            <source>Close</source>
+            <translation>Close</translation>
         </message>
         <message>
             <source>Open with...</source>
             <translation>Open with...</translation>
         </message>
         <message>
-            <source>Close completion dialog</source>
-            <translation>Close completion dialog</translation>
+            <source>Open downloaded file with default application</source>
+            <translation>Open downloaded file with default application</translation>
         </message>
         <message>
-            <source>Download Completed</source>
-            <translation>Download Completed</translation>
+            <source>Your file has been downloaded successfully and is ready to use.</source>
+            <translation>Your file has been downloaded successfully and is ready to use.</translation>
+        </message>
+        <message>
+            <source>Click and drag this file directly to any folder, desktop, file manager, or application</source>
+            <translation>Click and drag this file directly to any folder, desktop, file manager, or application</translation>
         </message>
     </context>
     <context>
         <name>DeleteDialog</name>
+        <message>
+            <source>Also delete files from disk (permanently)</source>
+            <translation>Also delete files from disk (permanently)</translation>
+        </message>
         <message>
             <source>Yes</source>
             <translation>Yes</translation>
@@ -3255,10 +3289,6 @@
             <translation>Delete Completed Downloads" if is_completed else "Delete</translation>
         </message>
         <message>
-            <source>Also delete files from disk (permanently)</source>
-            <translation>Also delete files from disk (permanently)</translation>
-        </message>
-        <message>
             <source>No</source>
             <translation>No</translation>
         </message>
@@ -3266,406 +3296,442 @@
     <context>
         <name>File_infoDialog</name>
         <message>
-            <source>...</source>
-            <translation>...</translation>
-        </message>
-        <message>
-            <source>Cancel and discard download request</source>
-            <translation>Cancel and discard download request</translation>
-        </message>
-        <message>
-            <source>Destination path and filename for the download</source>
-            <translation>Destination path and filename for the download</translation>
-        </message>
-        <message>
-            <source>Download Later</source>
-            <translation>Download Later</translation>
-        </message>
-        <message>
-            <source>Start Download</source>
-            <translation>Start Download</translation>
-        </message>
-        <message>
-            <source>Browse folder to select save location</source>
-            <translation>Browse folder to select save location</translation>
-        </message>
-        <message>
-            <source>Category to organize and route the download file</source>
-            <translation>Category to organize and route the download file</translation>
-        </message>
-        <message>
             <source>Full download source URL</source>
             <translation>Full download source URL</translation>
+        </message>
+        <message>
+            <source>Begin downloading this file immediately</source>
+            <translation>Begin downloading this file immediately</translation>
+        </message>
+        <message>
+            <source>...</source>
+            <translation>...</translation>
         </message>
         <message>
             <source>Detected content size and file type</source>
             <translation>Detected content size and file type</translation>
         </message>
         <message>
-            <source>Add download to list in paused state</source>
-            <translation>Add download to list in paused state</translation>
+            <source>Cancel and discard download request</source>
+            <translation>Cancel and discard download request</translation>
         </message>
         <message>
-            <source>Download File Info</source>
-            <translation>Download File Info</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>Cancel</translation>
-        </message>
-        <message>
-            <source>Don</source>
-            <translation>Don</translation>
+            <source>Download Later</source>
+            <translation>Download Later</translation>
         </message>
         <message>
             <source>Skip this confirmation window and start downloads directly in the future (can be re-enabled in Options \u2192 Downloads)</source>
             <translation>Skip this confirmation window and start downloads directly in the future (can be re-enabled in Options \u2192 Downloads)</translation>
         </message>
         <message>
-            <source>Begin downloading this file immediately</source>
-            <translation>Begin downloading this file immediately</translation>
+            <source>Cancel</source>
+            <translation>Cancel</translation>
+        </message>
+        <message>
+            <source>Category to organize and route the download file</source>
+            <translation>Category to organize and route the download file</translation>
+        </message>
+        <message>
+            <source>Browse folder to select save location</source>
+            <translation>Browse folder to select save location</translation>
+        </message>
+        <message>
+            <source>Add download to list in paused state</source>
+            <translation>Add download to list in paused state</translation>
+        </message>
+        <message>
+            <source>Start Download</source>
+            <translation>Start Download</translation>
+        </message>
+        <message>
+            <source>Don</source>
+            <translation>Don</translation>
+        </message>
+        <message>
+            <source>Destination path and filename for the download</source>
+            <translation>Destination path and filename for the download</translation>
+        </message>
+        <message>
+            <source>Download File Info</source>
+            <translation>Download File Info</translation>
         </message>
     </context>
     <context>
         <name>Media_downloaderDialog</name>
         <message>
-            <source>Audio Format:</source>
-            <translation>Audio Format:</translation>
-        </message>
-        <message>
-            <source>Start download for selected format (merges video + audio + thumbnail + subtitles)</source>
-            <translation>Start download for selected format (merges video + audio + thumbnail + subtitles)</translation>
-        </message>
-        <message>
-            <source>Single</source>
-            <translation>Single</translation>
-        </message>
-        <message>
-            <source>Download single media</source>
-            <translation>Download single media</translation>
-        </message>
-        <message>
-            <source>Pipeline Engines</source>
-            <translation>Pipeline Engines</translation>
-        </message>
-        <message>
-            <source>Pipeline Engines &amp; Settings (Engines Missing / Attention Needed)</source>
-            <translation>Pipeline Engines &amp; Settings (Engines Missing / Attention Needed)</translation>
-        </message>
-        <message>
-            <source>Audio Only</source>
-            <translation>Audio Only</translation>
-        </message>
-        <message>
-            <source>📁 Open Binaries Folder</source>
-            <translation>📁 Open Binaries Folder</translation>
-        </message>
-        <message>
-            <source>Quality / Bitrate:</source>
-            <translation>Quality / Bitrate:</translation>
-        </message>
-        <message>
-            <source>Playlist</source>
-            <translation>Playlist</translation>
-        </message>
-        <message>
-            <source>0 of 0 items selected</source>
-            <translation>0 of 0 items selected</translation>
-        </message>
-        <message>
-            <source>Show individual audio and video streams table for advanced format selection</source>
-            <translation>Show individual audio and video streams table for advanced format selection</translation>
-        </message>
-        <message>
-            <source>Uploader: Unknown | Duration: 0s</source>
-            <translation>Uploader: Unknown | Duration: 0s</translation>
-        </message>
-        <message>
-            <source>Embed ID3 Tags</source>
-            <translation>Embed ID3 Tags</translation>
-        </message>
-        <message>
-            <source>Embed Artwork</source>
-            <translation>Embed Artwork</translation>
-        </message>
-        <message>
-            <source>Range:</source>
-            <translation>Range:</translation>
-        </message>
-        <message>
-            <source>Select All</source>
-            <translation>Select All</translation>
-        </message>
-        <message>
-            <source>Invert</source>
-            <translation>Invert</translation>
-        </message>
-        <message>
-            <source>Deselect All</source>
-            <translation>Deselect All</translation>
-        </message>
-        <message>
-            <source>Select download queue for the downloaded item(s)</source>
-            <translation>Select download queue for the downloaded item(s)</translation>
-        </message>
-        <message>
-            <source>Pipeline Engines &amp; Settings (Update Available)</source>
-            <translation>Pipeline Engines &amp; Settings (Update Available)</translation>
-        </message>
-        <message>
-            <source>Video Batch</source>
-            <translation>Video Batch</translation>
-        </message>
-        <message>
-            <source>Save all tracks inside a dedicated subfolder named after the playlist</source>
-            <translation>Save all tracks inside a dedicated subfolder named after the playlist</translation>
-        </message>
-        <message>
-            <source>Parse media formats or playlist items using yt-dlp</source>
-            <translation>Parse media formats or playlist items using yt-dlp</translation>
-        </message>
-        <message>
-            <source>Paste</source>
-            <translation>Paste</translation>
-        </message>
-        <message>
-            <source>yt-dlp update channel (Stable or Nightly build)</source>
-            <translation>yt-dlp update channel (Stable or Nightly build)</translation>
-        </message>
-        <message>
-            <source>Video:</source>
-            <translation>Video:</translation>
-        </message>
-        <message>
-            <source>Pipeline Engines &amp; Settings</source>
-            <translation>Pipeline Engines &amp; Settings</translation>
-        </message>
-        <message>
-            <source>Enter URL</source>
-            <translation>Enter URL</translation>
-        </message>
-        <message>
-            <source>Video Title</source>
-            <translation>Video Title</translation>
-        </message>
-        <message>
-            <source>● Checking...</source>
-            <translation>● Checking...</translation>
-        </message>
-        <message>
-            <source>Filter video container / codec</source>
-            <translation>Filter video container / codec</translation>
-        </message>
-        <message>
-            <source>Update All</source>
-            <translation>Update All</translation>
-        </message>
-        <message>
-            <source>Remember selection</source>
-            <translation>Remember selection</translation>
-        </message>
-        <message>
-            <source>FPS:</source>
-            <translation>FPS:</translation>
-        </message>
-        <message>
-            <source>to</source>
-            <translation>to</translation>
-        </message>
-        <message>
-            <source>Apply Range</source>
-            <translation>Apply Range</translation>
-        </message>
-        <message>
-            <source>Total: 0 items</source>
-            <translation>Total: 0 items</translation>
-        </message>
-        <message>
-            <source>Auto-start from extension</source>
-            <translation>Auto-start from extension</translation>
-        </message>
-        <message>
             <source>Enter a video or playlist link above and click</source>
             <translation>Enter a video or playlist link above and click</translation>
-        </message>
-        <message>
-            <source>Batch Mode:</source>
-            <translation>Batch Mode:</translation>
-        </message>
-        <message>
-            <source>Paste URL from clipboard (Ctrl+V)</source>
-            <translation>Paste URL from clipboard (Ctrl+V)</translation>
-        </message>
-        <message>
-            <source>No playlist detected in this URL</source>
-            <translation>No playlist detected in this URL</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Close</translation>
-        </message>
-        <message>
-            <source>Save current quality, format choices, and selection mode for future downloads</source>
-            <translation>Save current quality, format choices, and selection mode for future downloads</translation>
-        </message>
-        <message>
-            <source>Analyze</source>
-            <translation>Analyze</translation>
-        </message>
-        <message>
-            <source>Embed ID3 metadata (Artist, Album, Track number) into audio files</source>
-            <translation>Embed ID3 metadata (Artist, Album, Track number) into audio files</translation>
-        </message>
-        <message>
-            <source>Video</source>
-            <translation>Video</translation>
-        </message>
-        <message>
-            <source>Filter video framerate (e.g. 60 fps, 30 fps)</source>
-            <translation>Filter video framerate (e.g. 60 fps, 30 fps)</translation>
-        </message>
-        <message>
-            <source>Playlist Title</source>
-            <translation>Playlist Title</translation>
-        </message>
-        <message>
-            <source>Queue:</source>
-            <translation>Queue:</translation>
         </message>
         <message>
             <source>Media Downloader</source>
             <translation>Media Downloader</translation>
         </message>
         <message>
-            <source>Paste video or playlist link (e.g. YouTube, Vimeo, Twitch)...</source>
-            <translation>Paste video or playlist link (e.g. YouTube, Vimeo, Twitch)...</translation>
-        </message>
-        <message>
-            <source>Download video with audio merged</source>
-            <translation>Download video with audio merged</translation>
-        </message>
-        <message>
-            <source>No playlist detected in URL</source>
-            <translation>No playlist detected in URL</translation>
-        </message>
-        <message>
-            <source>Audio</source>
-            <translation>Audio</translation>
-        </message>
-        <message>
-            <source>Prefix filenames with track order (e.g. 01 - Song)</source>
-            <translation>Prefix filenames with track order (e.g. 01 - Song)</translation>
-        </message>
-        <message>
-            <source>Filter audio container / codec</source>
-            <translation>Filter audio container / codec</translation>
-        </message>
-        <message>
-            <source>Automatically start downloading media links sent from the browser extension using preselected quality</source>
-            <translation>Automatically start downloading media links sent from the browser extension using preselected quality</translation>
-        </message>
-        <message>
-            <source>Embed album cover artwork into downloaded audio tracks</source>
-            <translation>Embed album cover artwork into downloaded audio tracks</translation>
-        </message>
-        <message>
-            <source>Type:</source>
-            <translation>Type:</translation>
-        </message>
-        <message>
-            <source>Audio:</source>
-            <translation>Audio:</translation>
-        </message>
-        <message>
-            <source>Available Formats &amp; Streams (Sorted High to Low Resolution, Audio-Only at Bottom):</source>
-            <translation>Available Formats &amp; Streams (Sorted High to Low Resolution, Audio-Only at Bottom):</translation>
-        </message>
-        <message>
-            <source>Filter tracks...</source>
-            <translation>Filter tracks...</translation>
-        </message>
-        <message>
-            <source>Mode:</source>
-            <translation>Mode:</translation>
-        </message>
-        <message>
-            <source>Quality:</source>
-            <translation>Quality:</translation>
-        </message>
-        <message>
-            <source>Select quality (auto-merges Video + Audio)</source>
-            <translation>Select quality (auto-merges Video + Audio)</translation>
-        </message>
-        <message>
-            <source>Extract and download audio track only</source>
-            <translation>Extract and download audio track only</translation>
-        </message>
-        <message>
-            <source>Preserve album track ordering by prefixing track numbers</source>
-            <translation>Preserve album track ordering by prefixing track numbers</translation>
-        </message>
-        <message>
-            <source>Close Media Downloader window</source>
-            <translation>Close Media Downloader window</translation>
-        </message>
-        <message>
-            <source>Create dedicated playlist subfolder</source>
-            <translation>Create dedicated playlist subfolder</translation>
-        </message>
-        <message>
-            <source>Stop ongoing link analysis</source>
-            <translation>Stop ongoing link analysis</translation>
-        </message>
-        <message>
-            <source>Download the entire playlist batch</source>
-            <translation>Download the entire playlist batch</translation>
+            <source>⚙️ Media Options...</source>
+            <translation>⚙️ Media Options...</translation>
         </message>
         <message>
             <source>Enter direct video URL or playlist link to analyze</source>
             <translation>Enter direct video URL or playlist link to analyze</translation>
         </message>
         <message>
+            <source>yt-dlp update channel (Stable or Nightly build)</source>
+            <translation>yt-dlp update channel (Stable or Nightly build)</translation>
+        </message>
+        <message>
+            <source>Analyze</source>
+            <translation>Analyze</translation>
+        </message>
+        <message>
+            <source>Audio</source>
+            <translation>Audio</translation>
+        </message>
+        <message>
+            <source>Invert</source>
+            <translation>Invert</translation>
+        </message>
+        <message>
+            <source>Save all tracks inside a dedicated subfolder named after the playlist</source>
+            <translation>Save all tracks inside a dedicated subfolder named after the playlist</translation>
+        </message>
+        <message>
+            <source>Stop ongoing link analysis</source>
+            <translation>Stop ongoing link analysis</translation>
+        </message>
+        <message>
+            <source>Audio Only</source>
+            <translation>Audio Only</translation>
+        </message>
+        <message>
+            <source>Batch Mode:</source>
+            <translation>Batch Mode:</translation>
+        </message>
+        <message>
+            <source>Single</source>
+            <translation>Single</translation>
+        </message>
+        <message>
+            <source>Pipeline Engines &amp; Settings (Engines Missing / Attention Needed)</source>
+            <translation>Pipeline Engines &amp; Settings (Engines Missing / Attention Needed)</translation>
+        </message>
+        <message>
+            <source>Remember selection</source>
+            <translation>Remember selection</translation>
+        </message>
+        <message>
+            <source>Paste video or playlist link (e.g. YouTube, Vimeo, Twitch)...</source>
+            <translation>Paste video or playlist link (e.g. YouTube, Vimeo, Twitch)...</translation>
+        </message>
+        <message>
+            <source>Embed ID3 Tags</source>
+            <translation>Embed ID3 Tags</translation>
+        </message>
+        <message>
+            <source>Quality / Bitrate:</source>
+            <translation>Quality / Bitrate:</translation>
+        </message>
+        <message>
             <source>Download</source>
             <translation>Download</translation>
         </message>
         <message>
-            <source>Advanced Mode</source>
-            <translation>Advanced Mode</translation>
+            <source>Video Title</source>
+            <translation>Video Title</translation>
+        </message>
+        <message>
+            <source>Uploader: Unknown | Duration: 0s</source>
+            <translation>Uploader: Unknown | Duration: 0s</translation>
+        </message>
+        <message>
+            <source>📁 Open Binaries Folder</source>
+            <translation>📁 Open Binaries Folder</translation>
+        </message>
+        <message>
+            <source>● Checking...</source>
+            <translation>● Checking...</translation>
+        </message>
+        <message>
+            <source>Audio Format:</source>
+            <translation>Audio Format:</translation>
+        </message>
+        <message>
+            <source>Audio:</source>
+            <translation>Audio:</translation>
+        </message>
+        <message>
+            <source>Download the entire playlist batch</source>
+            <translation>Download the entire playlist batch</translation>
+        </message>
+        <message>
+            <source>Create dedicated playlist subfolder</source>
+            <translation>Create dedicated playlist subfolder</translation>
+        </message>
+        <message>
+            <source>Playlist Title</source>
+            <translation>Playlist Title</translation>
+        </message>
+        <message>
+            <source>Paste</source>
+            <translation>Paste</translation>
+        </message>
+        <message>
+            <source>Download single media</source>
+            <translation>Download single media</translation>
+        </message>
+        <message>
+            <source>Parse media formats or playlist items using yt-dlp</source>
+            <translation>Parse media formats or playlist items using yt-dlp</translation>
+        </message>
+        <message>
+            <source>Show individual audio and video streams table for advanced format selection</source>
+            <translation>Show individual audio and video streams table for advanced format selection</translation>
+        </message>
+        <message>
+            <source>Select quality (auto-merges Video + Audio)</source>
+            <translation>Select quality (auto-merges Video + Audio)</translation>
+        </message>
+        <message>
+            <source>Preserve album track ordering by prefixing track numbers</source>
+            <translation>Preserve album track ordering by prefixing track numbers</translation>
+        </message>
+        <message>
+            <source>Video Batch</source>
+            <translation>Video Batch</translation>
+        </message>
+        <message>
+            <source>Type:</source>
+            <translation>Type:</translation>
+        </message>
+        <message>
+            <source>Automatically start downloading media links sent from the browser extension using preselected quality</source>
+            <translation>Automatically start downloading media links sent from the browser extension using preselected quality</translation>
+        </message>
+        <message>
+            <source>Start download for selected format (merges video + audio + thumbnail + subtitles)</source>
+            <translation>Start download for selected format (merges video + audio + thumbnail + subtitles)</translation>
+        </message>
+        <message>
+            <source>0 of 0 items selected</source>
+            <translation>0 of 0 items selected</translation>
+        </message>
+        <message>
+            <source>No playlist detected in URL</source>
+            <translation>No playlist detected in URL</translation>
+        </message>
+        <message>
+            <source>Paste URL from clipboard (Ctrl+V)</source>
+            <translation>Paste URL from clipboard (Ctrl+V)</translation>
+        </message>
+        <message>
+            <source>Pipeline Engines</source>
+            <translation>Pipeline Engines</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Close</translation>
+        </message>
+        <message>
+            <source>Apply Range</source>
+            <translation>Apply Range</translation>
+        </message>
+        <message>
+            <source>Select All</source>
+            <translation>Select All</translation>
+        </message>
+        <message>
+            <source>Video:</source>
+            <translation>Video:</translation>
+        </message>
+        <message>
+            <source>Total: 0 items</source>
+            <translation>Total: 0 items</translation>
+        </message>
+        <message>
+            <source>Range:</source>
+            <translation>Range:</translation>
+        </message>
+        <message>
+            <source>Filter video container / codec</source>
+            <translation>Filter video container / codec</translation>
         </message>
         <message>
             <source>Installed</source>
             <translation>Installed</translation>
         </message>
         <message>
-            <source>⚙️ Media Options...</source>
-            <translation>⚙️ Media Options...</translation>
+            <source>Pipeline Engines &amp; Settings</source>
+            <translation>Pipeline Engines &amp; Settings</translation>
+        </message>
+        <message>
+            <source>Prefix filenames with track order (e.g. 01 - Song)</source>
+            <translation>Prefix filenames with track order (e.g. 01 - Song)</translation>
+        </message>
+        <message>
+            <source>Queue:</source>
+            <translation>Queue:</translation>
+        </message>
+        <message>
+            <source>Quality:</source>
+            <translation>Quality:</translation>
+        </message>
+        <message>
+            <source>Save current quality, format choices, and selection mode for future downloads</source>
+            <translation>Save current quality, format choices, and selection mode for future downloads</translation>
+        </message>
+        <message>
+            <source>Update All</source>
+            <translation>Update All</translation>
+        </message>
+        <message>
+            <source>Embed album cover artwork into downloaded audio tracks</source>
+            <translation>Embed album cover artwork into downloaded audio tracks</translation>
+        </message>
+        <message>
+            <source>Embed ID3 metadata (Artist, Album, Track number) into audio files</source>
+            <translation>Embed ID3 metadata (Artist, Album, Track number) into audio files</translation>
+        </message>
+        <message>
+            <source>Filter tracks...</source>
+            <translation>Filter tracks...</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Video</translation>
+        </message>
+        <message>
+            <source>Extract and download audio track only</source>
+            <translation>Extract and download audio track only</translation>
+        </message>
+        <message>
+            <source>Mode:</source>
+            <translation>Mode:</translation>
+        </message>
+        <message>
+            <source>Auto-start from extension</source>
+            <translation>Auto-start from extension</translation>
+        </message>
+        <message>
+            <source>No playlist detected in this URL</source>
+            <translation>No playlist detected in this URL</translation>
+        </message>
+        <message>
+            <source>Enter URL</source>
+            <translation>Enter URL</translation>
+        </message>
+        <message>
+            <source>Advanced Mode</source>
+            <translation>Advanced Mode</translation>
+        </message>
+        <message>
+            <source>Deselect All</source>
+            <translation>Deselect All</translation>
+        </message>
+        <message>
+            <source>FPS:</source>
+            <translation>FPS:</translation>
+        </message>
+        <message>
+            <source>Embed Artwork</source>
+            <translation>Embed Artwork</translation>
+        </message>
+        <message>
+            <source>to</source>
+            <translation>to</translation>
+        </message>
+        <message>
+            <source>Available Formats &amp; Streams (Sorted High to Low Resolution, Audio-Only at Bottom):</source>
+            <translation>Available Formats &amp; Streams (Sorted High to Low Resolution, Audio-Only at Bottom):</translation>
+        </message>
+        <message>
+            <source>Download video with audio merged</source>
+            <translation>Download video with audio merged</translation>
+        </message>
+        <message>
+            <source>Filter audio container / codec</source>
+            <translation>Filter audio container / codec</translation>
+        </message>
+        <message>
+            <source>Pipeline Engines &amp; Settings (Update Available)</source>
+            <translation>Pipeline Engines &amp; Settings (Update Available)</translation>
+        </message>
+        <message>
+            <source>Playlist</source>
+            <translation>Playlist</translation>
+        </message>
+        <message>
+            <source>Filter video framerate (e.g. 60 fps, 30 fps)</source>
+            <translation>Filter video framerate (e.g. 60 fps, 30 fps)</translation>
+        </message>
+        <message>
+            <source>Select download queue for the downloaded item(s)</source>
+            <translation>Select download queue for the downloaded item(s)</translation>
+        </message>
+        <message>
+            <source>Close Media Downloader window</source>
+            <translation>Close Media Downloader window</translation>
         </message>
     </context>
     <context>
         <name>ProgressDialog</name>
         <message>
-            <source>KB/sec</source>
-            <translation>KB/sec</translation>
+            <source>Connecting...</source>
+            <translation>Connecting...</translation>
         </message>
         <message>
-            <source>Pause</source>
-            <translation>Pause</translation>
+            <source>Overall download progress</source>
+            <translation>Overall download progress</translation>
+        </message>
+        <message>
+            <source>Calculating...</source>
+            <translation>Calculating...</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Hide</translation>
+        </message>
+        <message>
+            <source>Use Speed Limiter</source>
+            <translation>Use Speed Limiter</translation>
+        </message>
+        <message>
+            <source>KB/sec</source>
+            <translation>KB/sec</translation>
         </message>
         <message>
             <source>Max speed:</source>
             <translation>Max speed:</translation>
         </message>
         <message>
+            <source>Pause</source>
+            <translation>Pause</translation>
+        </message>
+        <message>
+            <source>Pause or resume this download</source>
+            <translation>Pause or resume this download</translation>
+        </message>
+        <message>
+            <source>Hide progress window and continue downloading in the background</source>
+            <translation>Hide progress window and continue downloading in the background</translation>
+        </message>
+        <message>
+            <source>Unknown</source>
+            <translation>Unknown</translation>
+        </message>
+        <message>
             <source>Limit download speed to avoid slowing down internet browsing.</source>
             <translation>Limit download speed to avoid slowing down internet browsing.</translation>
         </message>
         <message>
-            <source>Cancel download and stop worker thread</source>
-            <translation>Cancel download and stop worker thread</translation>
+            <source>Start positions and download progress by connections</source>
+            <translation>Start positions and download progress by connections</translation>
         </message>
         <message>
-            <source>Overall download progress</source>
-            <translation>Overall download progress</translation>
+            <source>0.00 B/s</source>
+            <translation>0.00 B/s</translation>
+        </message>
+        <message>
+            <source>Show or hide multi-connection segment metrics panel</source>
+            <translation>Show or hide multi-connection segment metrics panel</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -3676,48 +3742,12 @@
             <translation>0 bytes</translation>
         </message>
         <message>
-            <source>Start positions and download progress by connections</source>
-            <translation>Start positions and download progress by connections</translation>
-        </message>
-        <message>
-            <source>Pause or resume this download</source>
-            <translation>Pause or resume this download</translation>
-        </message>
-        <message>
-            <source>Connecting...</source>
-            <translation>Connecting...</translation>
-        </message>
-        <message>
-            <source>Calculating...</source>
-            <translation>Calculating...</translation>
-        </message>
-        <message>
-            <source>Use Speed Limiter</source>
-            <translation>Use Speed Limiter</translation>
-        </message>
-        <message>
-            <source>Unknown</source>
-            <translation>Unknown</translation>
-        </message>
-        <message>
-            <source>0.00 B/s</source>
-            <translation>0.00 B/s</translation>
-        </message>
-        <message>
-            <source>Hide progress window and continue downloading in the background</source>
-            <translation>Hide progress window and continue downloading in the background</translation>
-        </message>
-        <message>
-            <source>Hide</source>
-            <translation>Hide</translation>
-        </message>
-        <message>
-            <source>Show or hide multi-connection segment metrics panel</source>
-            <translation>Show or hide multi-connection segment metrics panel</translation>
-        </message>
-        <message>
             <source>Details &gt;&gt;</source>
             <translation>Details &gt;&gt;</translation>
+        </message>
+        <message>
+            <source>Cancel download and stop worker thread</source>
+            <translation>Cancel download and stop worker thread</translation>
         </message>
     </context>
     <context>
@@ -3727,20 +3757,20 @@
             <translation>Open this file with default application</translation>
         </message>
         <message>
-            <source>Open</source>
-            <translation>Open</translation>
-        </message>
-        <message>
             <source>Close properties window</source>
             <translation>Close properties window</translation>
         </message>
         <message>
-            <source>File Information</source>
-            <translation>File Information</translation>
+            <source>Open</source>
+            <translation>Open</translation>
         </message>
         <message>
             <source>Close</source>
             <translation>Close</translation>
+        </message>
+        <message>
+            <source>File Information</source>
+            <translation>File Information</translation>
         </message>
     </context>
     <context>
@@ -3819,6 +3849,11 @@
             <source>Data usage and bandwidth monitor</source>
             <extracomment>Screenshot caption</extracomment>
             <translation>Data usage and bandwidth monitor</translation>
+        </message>
+        <message>
+            <source>Modern dark mode layout</source>
+            <extracomment>Screenshot caption</extracomment>
+            <translation>Modern dark mode layout</translation>
         </message>
     </context>
 </TS>
