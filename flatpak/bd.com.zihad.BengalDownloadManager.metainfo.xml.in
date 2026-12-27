@@ -87,6 +87,7 @@
           <li>Added a Microsoft Edge Add-ons button in Options and the Help menu so you can install the Edge browser extension in one click</li>
           <li>Clicking the Media status at the bottom while a media download is active now opens the Media Downloader with its options menu ready</li>
           <li>Gave the About window a little more vertical space so its details are easier to read</li>
+          <li>Fixed clipped status text in the download window so words like &#x27;Downloading&#x27; display completely</li>
         </ul>
       </description>
     </release>
