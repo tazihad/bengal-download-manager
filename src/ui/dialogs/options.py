@@ -1446,9 +1446,18 @@ class OptionsDialog(QDialog):
         self.btn_ext_chrome.setToolTip(self.tr("Open Chrome Web Store page for Bengal DM Connector"))
         self.btn_ext_chrome.clicked.connect(lambda: QDesktopServices.openUrl(QUrl("https://chromewebstore.google.com/detail/bengal-dm-connector/maabnenhophnabkehjgdaidaglneocbi")))
 
+        self.btn_ext_edge = QPushButton(self.tr(" Edge Store"))
+        self.btn_ext_edge.setFixedHeight(32)
+        self.btn_ext_edge.setCursor(Qt.CursorShape.PointingHandCursor)
+        self.btn_ext_edge.setIcon(get_monochrome_icon("edge", size=18))
+        self.btn_ext_edge.setToolTip(self.tr("Open Microsoft Edge Add-ons Store page for Bengal DM Connector"))
+        self.btn_ext_edge.clicked.connect(lambda: QDesktopServices.openUrl(QUrl("https://microsoftedge.microsoft.com/addons/detail/bengal-dm-connector/omnmodiiakocdfgeihfgcdabifjpkekk")))
+
         buttons_layout.addWidget(self.btn_ext_github)
         buttons_layout.addWidget(self.btn_ext_firefox)
         buttons_layout.addWidget(self.btn_ext_chrome)
+        buttons_layout.addWidget(self.btn_ext_edge)
+        buttons_layout.addStretch()
         get_ext_layout.addLayout(buttons_layout)
 
         layout.addWidget(grp_get_ext)

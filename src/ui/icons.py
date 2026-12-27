@@ -280,6 +280,15 @@ def draw_icon_path(painter: QPainter, name: str, size: int):
         painter.drawLine(QPointF(s * 0.65, s * 0.58), QPointF(s * 0.38, s * 0.72))
         painter.drawLine(QPointF(s * 0.35, s * 0.40), QPointF(s * 0.20, s * 0.58))
 
+    elif name == "edge":
+        # Microsoft Edge icon (circle + swirl)
+        painter.drawEllipse(QRectF(s * 0.20, s * 0.20, s * 0.60, s * 0.60))
+        swirl = QPainterPath()
+        swirl.moveTo(s * 0.26, s * 0.56)
+        swirl.cubicTo(s * 0.34, s * 0.34, s * 0.72, s * 0.30, s * 0.74, s * 0.52)
+        swirl.cubicTo(s * 0.76, s * 0.70, s * 0.56, s * 0.76, s * 0.42, s * 0.68)
+        painter.drawPath(swirl)
+
     elif name in ("scheduler", "queues", "alarm"):
         # Alarm Clock / Scheduler
         cx, cy = s * 0.50, s * 0.52
@@ -871,6 +880,21 @@ def draw_colorful_icon_path(painter: QPainter, name: str, size: int):
         painter.setBrush(QColor("#4285f4"))
         painter.drawEllipse(QRectF(s * 0.34, s * 0.34, s * 0.32, s * 0.32))
 
+    elif name == "edge":
+        grad = QLinearGradient(s * 0.14, s * 0.14, s * 0.86, s * 0.86)
+        grad.setColorAt(0.0, QColor("#0f9d58"))
+        grad.setColorAt(0.45, QColor("#0078d7"))
+        grad.setColorAt(1.0, QColor("#005a9e"))
+        painter.setBrush(grad)
+        painter.setPen(Qt.PenStyle.NoPen)
+        painter.drawEllipse(QRectF(s * 0.14, s * 0.14, s * 0.72, s * 0.72))
+        painter.setPen(QPen(QColor("#ffffff"), s * 0.07, Qt.PenStyle.SolidLine, Qt.PenCapStyle.RoundCap))
+        swirl = QPainterPath()
+        swirl.moveTo(s * 0.24, s * 0.56)
+        swirl.cubicTo(s * 0.32, s * 0.32, s * 0.72, s * 0.28, s * 0.76, s * 0.52)
+        swirl.cubicTo(s * 0.78, s * 0.72, s * 0.56, s * 0.80, s * 0.40, s * 0.70)
+        painter.drawPath(swirl)
+
     else:
         # Generic vibrant fallback
         grad = QLinearGradient(0, 0, s, s)
@@ -1196,6 +1220,15 @@ def draw_yaru_icon_path(painter: QPainter, name: str, size: int):
         painter.drawPie(QRectF(s * 0.22, s * 0.22, s * 0.56, s * 0.56), 240 * 16, 120 * 16)
         painter.setBrush(QColor("#4285f4"))
         painter.drawEllipse(QRectF(s * 0.36, s * 0.36, s * 0.28, s * 0.28))
+
+    elif name == "edge":
+        _draw_squircle("#0078d7")
+        painter.setPen(QPen(QColor("#ffffff"), s * 0.07, Qt.PenStyle.SolidLine, Qt.PenCapStyle.RoundCap))
+        swirl = QPainterPath()
+        swirl.moveTo(s * 0.26, s * 0.56)
+        swirl.cubicTo(s * 0.34, s * 0.32, s * 0.72, s * 0.30, s * 0.74, s * 0.52)
+        swirl.cubicTo(s * 0.76, s * 0.72, s * 0.56, s * 0.78, s * 0.42, s * 0.68)
+        painter.drawPath(swirl)
 
     else:
         _draw_squircle("#e95420")
