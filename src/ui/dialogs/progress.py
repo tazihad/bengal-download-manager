@@ -137,7 +137,7 @@ class DownloadProgressDialog(QDialog):
 
     def setup_status_tab(self):
         layout = QVBoxLayout(self.status_tab)
-        layout.setContentsMargins(5, 0, 5, 5)
+        layout.setContentsMargins(5, 0, 5, 3)
         layout.setSpacing(0)
 
         url_text = self.worker.url
@@ -145,7 +145,7 @@ class DownloadProgressDialog(QDialog):
         # Use a label with elided text for the URL
         self.lbl_url = QLabel()
         self.lbl_url.setToolTip(wrap_url_tooltip(url_text))
-        self.lbl_url.setStyleSheet("font-size: 8.5pt; color: palette(placeholder-text); padding-bottom: 4px;")
+        self.lbl_url.setStyleSheet("font-size: 8.5pt; color: palette(placeholder-text);")
         self.lbl_url.setTextInteractionFlags(Qt.TextInteractionFlag.TextSelectableByMouse)
         
         # Elide the URL text to fit the window width (with padding)
@@ -156,7 +156,8 @@ class DownloadProgressDialog(QDialog):
         layout.addWidget(self.lbl_url)
 
         grid = QGridLayout()
-        grid.setSpacing(10) 
+        grid.setHorizontalSpacing(10)
+        grid.setVerticalSpacing(3)
         grid.setContentsMargins(0, 0, 0, 0)
         grid.setColumnMinimumWidth(0, 150)
         grid.setColumnStretch(0, 0)
