@@ -79,15 +79,26 @@
 
   <!-- Release notes stay in English: they mirror the upstream release tags. -->
   <releases>
-    <release version="0.3.25" date="2026-11-23">
-      <url type="details">https://github.com/tazihad/bengal-download-manager/releases/tag/v0.3.25</url>
+    <release version="0.3.26" date="2026-12-27">
+      <url type="details">https://github.com/tazihad/bengal-download-manager/releases/tag/v0.3.26</url>
       <description translate="no">
-        <p>Bengal Download Manager 0.3.25 changes:</p>
+        <p>Bengal Download Manager 0.3.26 changes:</p>
         <ul>
-          <li>Engine: Do not append .bin to extensionless files served as octet-stream</li>
-          <li>Media: Show dependency update downloads in --debug logging</li>
+          <li>Added a Microsoft Edge Add-ons button in Options and the Help menu so you can install the Edge browser extension in one click</li>
+          <li>Clicking the Media status at the bottom while a media download is active now opens the Media Downloader with its options menu ready</li>
+          <li>Gave the About window a little more vertical space so its details are easier to read</li>
         </ul>
       </description>
+    </release>
+    <release version="0.3.25" date="2026-11-23">
+        <url type="details">https://github.com/tazihad/bengal-download-manager/releases/tag/v0.3.25</url>
+        <description translate="no">
+        <p>Bengal Download Manager 0.3.25 changes:</p>
+        <ul>
+                <li>Engine: Do not append .bin to extensionless files served as octet-stream</li>
+                <li>Media: Show dependency update downloads in --debug logging</li>
+            </ul>
+        </description>
     </release>
     <release version="0.3.24" date="2026-11-23">
         <url type="details">https://github.com/tazihad/bengal-download-manager/releases/tag/v0.3.24</url>
