@@ -33,11 +33,12 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Set up Python
-        uses: actions/setup-python@v7
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v7
         with:
           python-version: '3.15.2'
-          cache: 'pip'
+          activate-environment: true
+          enable-cache: true
 
       - name: Install System Dependencies
         uses: ./.github/actions/setup-apt
@@ -45,13 +46,10 @@ jobs:
           packages: libqt6gui6 desktop-file-utils appstream
 
       - name: Install Python Dependencies
-        run: |
-          python -m pip install --upgrade pip
-          pip install -e .[dev]
+        run: uv sync --locked --extra dev
 
       - name: Validate Version Consistency Across Manifests
-        run: |
-          python3 scripts/sync_version.py --check
+        run: uv run python scripts/sync_version.py --check
 
       - name: Validate Stable Version on Main PRs
         if: github.base_ref == 'main'
@@ -70,5 +68,4 @@ jobs:
         env:
           QT_QPA_PLATFORM: offscreen
           PYTHONPATH: src
-        run: |
-          pytest -v tests/
+        run: uv run pytest -v tests/
