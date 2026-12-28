@@ -79,15 +79,25 @@
 
   <!-- Release notes stay in English: they mirror the upstream release tags. -->
   <releases>
-    <release version="0.3.27" date="2026-12-28">
-      <url type="details">https://github.com/tazihad/bengal-download-manager/releases/tag/v0.3.27</url>
+    <release version="0.3.28" date="2026-12-28">
+      <url type="details">https://github.com/tazihad/bengal-download-manager/releases/tag/v0.3.28</url>
       <description translate="no">
-        <p>Bengal Download Manager 0.3.27 changes:</p>
+        <p>Bengal Download Manager 0.3.28 changes:</p>
         <ul>
-          <li>Fixed a slowdown and dropped frames when opening drop-down menus in Options</li>
-          <li>Kept builds consistent so menus and windows look and respond the same in every release</li>
+          <li>Restored the app icon on AppImage downloads so the file shows the Bengal icon again</li>
+          <li>Drop-down menus in Options continue to open instantly</li>
         </ul>
       </description>
+    </release>
+    <release version="0.3.27" date="2026-12-28">
+        <url type="details">https://github.com/tazihad/bengal-download-manager/releases/tag/v0.3.27</url>
+        <description translate="no">
+        <p>Bengal Download Manager 0.3.27 changes:</p>
+        <ul>
+                <li>Fixed a slowdown and dropped frames when opening drop-down menus in Options</li>
+                <li>Kept builds consistent so menus and windows look and respond the same in every release</li>
+            </ul>
+        </description>
     </release>
     <release version="0.3.26" date="2026-12-27">
         <url type="details">https://github.com/tazihad/bengal-download-manager/releases/tag/v0.3.26</url>
