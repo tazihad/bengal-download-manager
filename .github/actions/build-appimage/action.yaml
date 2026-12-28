@@ -82,6 +82,11 @@ runs:
             install -Dm644 assets/logo.svg AppDir/usr/share/icons/hicolor/scalable/apps/bd.com.zihad.BengalDownloadManager.svg
             install -Dm644 assets/logo.svg AppDir/usr/share/icons/hicolor/scalable/apps/bengal-download-manager.svg
         fi
+        # appimagetool derives .DirIcon only from a PNG/XPM at the AppDir root
+        # (SVG is ignored since AppImage/appimagetool@b082d2e); symlink the
+        # existing 256x256 PNG so no extra icon bytes are added to the bundle.
+        ln -sf usr/share/icons/hicolor/256x256/apps/bd.com.zihad.BengalDownloadManager.png \
+            AppDir/bd.com.zihad.BengalDownloadManager.png
         install -Dm644 flatpak/bd.com.zihad.BengalDownloadManager.desktop AppDir/usr/share/applications/bd.com.zihad.BengalDownloadManager.desktop
         install -Dm644 flatpak/bd.com.zihad.BengalDownloadManager.desktop AppDir/usr/share/applications/bengal-download-manager.desktop
         if [ -f flatpak/bd.com.zihad.BengalDownloadManager.metainfo.xml ]; then
