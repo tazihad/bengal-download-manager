@@ -27,6 +27,17 @@ def _make_bundle(root, name="_MEIabc123", version="0.3.22", mtime=_OLD):
     return bundle
 
 
+def _make_ytdlp_bundle(root, name="_MEIyt12345", mtime=_OLD):
+    """Create markers matching the standalone PyInstaller onefile yt-dlp build."""
+    bundle = root / name
+    bundle.mkdir(parents=True)
+    (bundle / "base_library.zip").write_bytes(b"")
+    (bundle / "curl_cffi").mkdir()
+    (bundle / "Cryptodome").mkdir()
+    os.utime(bundle, (mtime, mtime))
+    return bundle
+
+
 def test_removes_stale_bundle(tmp_path):
     bundle = _make_bundle(tmp_path)
 
@@ -34,6 +45,43 @@ def test_removes_stale_bundle(tmp_path):
 
     assert removed == [bundle]
     assert not bundle.exists()
+
+
+def test_removes_stale_ytdlp_bundle(tmp_path):
+    bundle = _make_ytdlp_bundle(tmp_path)
+
+    removed = cleanup_stale_pyinstaller_dirs(tmp_path, in_use=lambda _path: False)
+
+    assert removed == [bundle]
+    assert not bundle.exists()
+
+
+def test_keeps_current_ytdlp_bundle(tmp_path, monkeypatch):
+    bundle = _make_ytdlp_bundle(tmp_path)
+    monkeypatch.setattr(sys, "_MEIPASS", str(bundle), raising=False)
+
+    removed = cleanup_stale_pyinstaller_dirs(tmp_path, in_use=lambda _path: False)
+
+    assert removed == []
+    assert bundle.exists()
+
+
+def test_keeps_ytdlp_bundle_used_by_running_process(tmp_path):
+    bundle = _make_ytdlp_bundle(tmp_path)
+
+    removed = cleanup_stale_pyinstaller_dirs(tmp_path, in_use=lambda _path: True)
+
+    assert removed == []
+    assert bundle.exists()
+
+
+def test_keeps_recent_ytdlp_bundle(tmp_path):
+    bundle = _make_ytdlp_bundle(tmp_path, name="_MEIytrecent", mtime=time.time())
+
+    removed = cleanup_stale_pyinstaller_dirs(tmp_path, in_use=lambda _path: False)
+
+    assert removed == []
+    assert bundle.exists()
 
 
 def test_keeps_current_bundle(tmp_path, monkeypatch):

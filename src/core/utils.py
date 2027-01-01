@@ -546,6 +546,27 @@ def get_cache_dir():
     os.makedirs(path, exist_ok=True)
     return path
 
+
+def get_subprocess_temp_dir():
+    """
+    Returns a persistent, user-writable temporary directory for external tools.
+
+    PyInstaller ``--onefile`` binaries (notably the standalone ``yt-dlp`` build)
+    unpack ~90 MB into ``$TMPDIR`` on every invocation. Inside Flatpak/Snap the
+    default ``/tmp`` is RAM-backed tmpfs, so repeated or killed invocations can
+    exhaust the runtime directory. Routing subprocess temp files into the
+    XDG cache directory keeps them on persistent host storage instead.
+    """
+    path = os.path.join(get_cache_dir(), 'tmp')
+    os.makedirs(path, exist_ok=True)
+    return path
+
+
+def ensure_process_temp_dir():
+    """Points this process's default temp directory at the persistent cache temp dir."""
+    os.environ["TMPDIR"] = get_subprocess_temp_dir()
+
+
 def load_proxy_config():
     path = os.path.join(get_config_dir(), "proxy.json")
     default = {
@@ -1007,6 +1028,10 @@ def get_clean_env(extra_paths=None):
     # 5. Prepend extra tool paths to PATH if provided
     if extra_paths:
         clean_env["PATH"] = f"{extra_paths}:{clean_env.get('PATH', '')}"
+
+    # 6. Route subprocess temp files (especially PyInstaller onefile yt-dlp
+    #    extraction) to persistent cache storage rather than RAM-backed /tmp.
+    clean_env["TMPDIR"] = get_subprocess_temp_dir()
 
     return clean_env
 

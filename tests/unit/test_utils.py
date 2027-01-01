@@ -10,6 +10,9 @@ from core.utils import (
     get_user_home_dir,
     get_config_dir,
     get_cache_dir,
+    get_subprocess_temp_dir,
+    ensure_process_temp_dir,
+    get_clean_env,
     is_debug_mode,
     is_verbose_mode,
     load_proxy_config,
@@ -244,4 +247,20 @@ class TestUtilsModuleImports:
         import core.utils as utils
         assert hasattr(utils, "time")
         assert callable(utils.time.time)
+
+
+class TestSubprocessTempDir:
+    def test_under_cache_dir(self):
+        assert os.path.dirname(get_subprocess_temp_dir()) == get_cache_dir()
+        assert os.path.isdir(get_subprocess_temp_dir())
+
+    def test_clean_env_redirects_tmpdir(self, monkeypatch):
+        monkeypatch.setenv("TMPDIR", "/tmp/_MEIstale123")
+        env = get_clean_env()
+        assert env["TMPDIR"] == get_subprocess_temp_dir()
+
+    def test_ensure_process_temp_dir(self, monkeypatch):
+        monkeypatch.delenv("TMPDIR", raising=False)
+        ensure_process_temp_dir()
+        assert os.environ["TMPDIR"] == get_subprocess_temp_dir()
 

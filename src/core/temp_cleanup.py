@@ -7,9 +7,14 @@ exits normally, but a forced termination (crash, system shutdown, Flatpak
 backed by RAM, so a handful of leftover bundles can exhaust the user's runtime
 directory and prevent other applications from starting.
 
+The standalone ``yt-dlp`` binary managed by Bengal Download Manager is also a
+PyInstaller ``--onefile`` build, so killing a timed-out or cancelled media
+subprocess leaves a similar ~90 MB directory behind.
+
 This module removes only directories that clearly belong to an older Bengal
-Download Manager bundle. The current bundle, foreign ``_MEI*`` directories,
-recent directories, and directories referenced by a live process are preserved.
+Download Manager or ``yt-dlp`` bundle. The current bundle, foreign ``_MEI*``
+directories, recent directories, and directories referenced by a live process
+are preserved.
 """
 
 from __future__ import annotations
@@ -36,6 +41,9 @@ _ASSET_MARKERS = (
     "assets/bd.com.zihad.BengalDownloadManager.png",
     "assets/logo.svg",
 )
+# Standalone yt-dlp Linux builds bundle curl_cffi and Cryptodome alongside
+# base_library.zip, without Bengal's VERSION or asset markers.
+_YTDLP_MARKERS = ("base_library.zip", "curl_cffi", "Cryptodome")
 _MIN_AGE_SECONDS = 30 * 60
 
 InUseProbe = Callable[[Path], bool]
@@ -52,6 +60,19 @@ def _looks_like_bdm_bundle(path: Path) -> bool:
         return bool(_VERSION_RE.match(version))
     except OSError:
         return False
+
+
+def _looks_like_ytdlp_bundle(path: Path) -> bool:
+    """Return True for a PyInstaller onefile bundle from the standalone yt-dlp binary."""
+    try:
+        return all((path / marker).exists() for marker in _YTDLP_MARKERS)
+    except OSError:
+        return False
+
+
+def _looks_like_known_bundle(path: Path) -> bool:
+    """Return True for a stale Bengal Download Manager or yt-dlp onefile bundle."""
+    return _looks_like_bdm_bundle(path) or _looks_like_ytdlp_bundle(path)
 
 
 def _is_owned_by_current_user(path: Path) -> bool:
@@ -104,9 +125,10 @@ def cleanup_stale_pyinstaller_dirs(
     in_use: Optional[InUseProbe] = None,
     now: Optional[float] = None,
 ) -> List[Path]:
-    """Remove stale Bengal Download Manager ``_MEI*`` extraction directories.
+    """Remove stale Bengal Download Manager and ``yt-dlp`` ``_MEI*`` extraction directories.
 
-    :param temp_root: Directory to scan. Defaults to ``tempfile.gettempdir()``.
+    :param temp_root: Directory to scan. Defaults to ``tempfile.gettempdir()``
+        (or ``get_subprocess_temp_dir()`` when the process temp dir is redirected).
     :param min_age_seconds: Skip directories modified more recently than this.
     :param in_use: Optional probe used to detect directories used by a process.
     :param now: Optional timestamp override (used by tests).
@@ -153,7 +175,7 @@ def cleanup_stale_pyinstaller_dirs(
 
         if not _is_owned_by_current_user(entry):
             continue
-        if not _looks_like_bdm_bundle(entry):
+        if not _looks_like_known_bundle(entry):
             continue
         if _is_recent(entry, timestamp, min_age_seconds):
             continue
