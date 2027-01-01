@@ -35,7 +35,12 @@ from PyQt6.QtWidgets import QApplication, QStyle
 from PyQt6.QtCore import Qt, QTimer, qInstallMessageHandler, QtMsgType
 
 from core.utils import setup_logging, get_config_dir, is_debug_mode, is_verbose_mode
-from core.utils import is_running_in_flatpak, sync_flatpak_autostart
+from core.utils import (
+    ensure_process_temp_dir,
+    get_subprocess_temp_dir,
+    is_running_in_flatpak,
+    sync_flatpak_autostart,
+)
 from core.services.ipc_service import (
     DM_CONNECTOR_PORT,
     SignalEmitter,
@@ -158,15 +163,18 @@ def main():
     if is_debug or is_verbose:
         logger.debug("Command-line arguments: %s", sys.argv)
 
-    # Remove leftover PyInstaller onefile bundles from unclean shutdowns. Inside
-    # Flatpak these live on a RAM-backed tmpfs and can fill the runtime directory.
+    # Remove leftover PyInstaller onefile bundles (Bengal and standalone yt-dlp)
+    # from unclean shutdowns. Inside Flatpak/Snap /tmp is RAM-backed tmpfs and
+    # repeated ~90 MB extractions can exhaust the runtime directory.
     try:
         from core.temp_cleanup import cleanup_stale_pyinstaller_dirs
         removed_tmp = cleanup_stale_pyinstaller_dirs()
+        removed_tmp += cleanup_stale_pyinstaller_dirs(get_subprocess_temp_dir())
         if removed_tmp:
             logger.debug("Cleaned up %d stale PyInstaller temp directories", len(removed_tmp))
     except Exception:
         pass
+    ensure_process_temp_dir()
 
     def exception_hook(exc_type, exc_value, exc_tb):
         if issubclass(exc_type, KeyboardInterrupt):
@@ -370,6 +378,20 @@ def main():
     heartbeat_timer = QTimer()
     heartbeat_timer.timeout.connect(lambda: None)
     heartbeat_timer.start(100)
+
+    # Reclaim _MEI* bundles orphaned by killed/cancelled yt-dlp subprocesses during long sessions.
+    def _cleanup_stale_subprocess_temp():
+        try:
+            from core.temp_cleanup import cleanup_stale_pyinstaller_dirs
+            removed = cleanup_stale_pyinstaller_dirs(get_subprocess_temp_dir())
+            if removed:
+                logger.debug("Cleaned up %d stale PyInstaller temp directories", len(removed))
+        except Exception:
+            pass
+
+    temp_cleanup_timer = QTimer()
+    temp_cleanup_timer.timeout.connect(_cleanup_stale_subprocess_temp)
+    temp_cleanup_timer.start(10 * 60 * 1000)
 
     if start_min:
         window.start_minimized = True
