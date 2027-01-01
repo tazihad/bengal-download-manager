@@ -79,15 +79,25 @@
 
   <!-- Release notes stay in English: they mirror the upstream release tags. -->
   <releases>
-    <release version="0.3.28" date="2026-12-28">
-      <url type="details">https://github.com/tazihad/bengal-download-manager/releases/tag/v0.3.28</url>
+    <release version="0.3.29" date="2027-01-01">
+      <url type="details">https://github.com/tazihad/bengal-download-manager/releases/tag/v0.3.29</url>
       <description translate="no">
-        <p>Bengal Download Manager 0.3.28 changes:</p>
+        <p>Bengal Download Manager 0.3.29 changes:</p>
         <ul>
-          <li>Restored the app icon on AppImage downloads so the file shows the Bengal icon again</li>
-          <li>Drop-down menus in Options continue to open instantly</li>
+          <li>Fixed the Flatpak and Snap editions gradually filling temporary storage, which could make media links and other apps stop working until the next reboot</li>
+          <li>Video link checks and media downloads now keep their temporary files on disk instead of in memory, so they stay reliable even when a check is cancelled or times out</li>
         </ul>
       </description>
+    </release>
+    <release version="0.3.28" date="2026-12-28">
+        <url type="details">https://github.com/tazihad/bengal-download-manager/releases/tag/v0.3.28</url>
+        <description translate="no">
+        <p>Bengal Download Manager 0.3.28 changes:</p>
+        <ul>
+                <li>Restored the app icon on AppImage downloads so the file shows the Bengal icon again</li>
+                <li>Drop-down menus in Options continue to open instantly</li>
+            </ul>
+        </description>
     </release>
     <release version="0.3.27" date="2026-12-28">
         <url type="details">https://github.com/tazihad/bengal-download-manager/releases/tag/v0.3.27</url>

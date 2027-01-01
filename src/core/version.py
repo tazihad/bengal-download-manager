@@ -120,7 +120,7 @@ def _get_version():
     except Exception:
         pass
 
-    return "0.3.28"
+    return "0.3.29-alpha.1"
 
 VERSION = _get_version()
 
